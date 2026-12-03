@@ -2,7 +2,7 @@
 
 ── Processing 2027 PWHL season ─────────────────────────────────────────────────
 ℹ Fetching 2027 PWHL schedule
-2026-12-02 03:00:13.171628: Invalid season or no schedule data available! Try a season from 2023 onwards!
+2026-12-03 03:00:11.399325: Invalid season or no schedule data available! Try a season from 2023 onwards!
 ℹ 0 completed games in schedule
 ℹ Fetching 2027 PWHL schedule! No completed games. Skipping season.
 ℹ Fetching 2027 PWHL schedule✔ Fetched 2027 PWHL schedule [1.1s]
