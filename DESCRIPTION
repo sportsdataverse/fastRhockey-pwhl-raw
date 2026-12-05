@@ -9,7 +9,7 @@ Authors@R: c(
 Description: A utility to scrape raw play-by-play data, game summaries,
     and statistics from the Professional Women's Hockey League <https://www.thepwhl.com/>
     via the HockeyTech API.
-License: MIT + file LICENSE
+License: CC BY 4.0
 URL: https://fastRhockey.sportsdataverse.org/,
     https://github.com/sportsdataverse/fastRhockey
 BugReports: https://github.com/sportsdataverse/fastRhockey/issues
