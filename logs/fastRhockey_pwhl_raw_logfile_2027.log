@@ -2,16 +2,17 @@
 
 ── Processing 2027 PWHL season ─────────────────────────────────────────────────
 ℹ Fetching 2027 PWHL schedule
-2026-12-08 03:00:14.392911: Invalid season or no schedule data available! Try a season from 2023 onwards!
-ℹ 6 completed games in schedule
+2026-12-09 03:00:13.208047: Invalid season or no schedule data available! Try a season from 2023 onwards!
+ℹ 7 completed games in schedule
 ℹ Fetching 2027 PWHL schedule✔ Fetched 2027 PWHL schedule [1.2s]
 
-ℹ Scraping 0 games for 2027
-✔ Scraped 0 games for 2027 [46ms]
+ℹ Scraping 1 games for 2027
+ℹ   Progress: 1/1 games
+ℹ Scraping 1 games for 2027✔ Scraped 1 games for 2027 [5.5s]
 
 ℹ Updating 2027 schedule with JSON links
-✔ 6 of 180 games linked (326 raw, 326 final)
-ℹ Updating 2027 schedule with JSON links✔ Updated 2027 schedule with JSON links [487ms]
+✔ 7 of 180 games linked (327 raw, 327 final)
+ℹ Updating 2027 schedule with JSON links✔ Updated 2027 schedule with JSON links [541ms]
 
 ℹ Building master schedule
 Error in `dplyr::bind_rows()`:
@@ -33,4 +34,4 @@ Backtrace:
  13.         └─vctrs:::stop_vctrs(...) at vctrs/R/conditions.R:95:3
  14.           └─rlang::abort(message, class = c(class, "vctrs_error"), ..., call = call) at vctrs/R/conditions.R:65:3
 Execution halted
-nothing to commit for: PWHL Raw Updated (Start: 2027 End: 2027)
+pushed: PWHL Raw Updated (Start: 2027 End: 2027) (attempt 1)
