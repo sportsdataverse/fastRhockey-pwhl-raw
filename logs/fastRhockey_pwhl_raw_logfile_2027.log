@@ -2,17 +2,17 @@
 
 ── Processing 2027 PWHL season ─────────────────────────────────────────────────
 ℹ Fetching 2027 PWHL schedule
-2026-12-20 03:00:12.142282: Invalid season or no schedule data available! Try a season from 2023 onwards!
-ℹ 22 completed games in schedule
-ℹ Fetching 2027 PWHL schedule✔ Fetched 2027 PWHL schedule [934ms]
+2026-12-21 03:00:14.250585: Invalid season or no schedule data available! Try a season from 2023 onwards!
+ℹ 25 completed games in schedule
+ℹ Fetching 2027 PWHL schedule✔ Fetched 2027 PWHL schedule [1.1s]
 
-ℹ Scraping 2 games for 2027
-ℹ   Progress: 2/2 games
-ℹ Scraping 2 games for 2027✔ Scraped 2 games for 2027 [7.5s]
+ℹ Scraping 3 games for 2027
+ℹ   Progress: 3/3 games
+ℹ Scraping 3 games for 2027✔ Scraped 3 games for 2027 [13.2s]
 
 ℹ Updating 2027 schedule with JSON links
-✔ 22 of 180 games linked (342 raw, 342 final)
-ℹ Updating 2027 schedule with JSON links✔ Updated 2027 schedule with JSON links [434ms]
+✔ 25 of 180 games linked (345 raw, 345 final)
+ℹ Updating 2027 schedule with JSON links✔ Updated 2027 schedule with JSON links [561ms]
 
 ℹ Building master schedule
 Error in `dplyr::bind_rows()`:
