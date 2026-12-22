@@ -67,20 +67,25 @@ do
         git pull >> /dev/null
         git config --local user.email "action@github.com"
         git config --local user.name "Github Action"
-        Rscript R/scrape_pwhl_raw.R -s $i -e $i -r $RESCRAPE
-        sdv_commit_push "PWHL Raw Updated (Start: $i End: $i)" pwhl || PUSH_RC=1
+        BLOCK_RC=0
+        Rscript R/scrape_pwhl_raw.R -s $i -e $i -r $RESCRAPE || BLOCK_RC=1
+        # Commit even after an R failure: games already captured are still good.
+        sdv_commit_push "PWHL Raw Updated (Start: $i End: $i)" pwhl || BLOCK_RC=1
+        exit "$BLOCK_RC"
     } 2>&1 | tee "$TMPLOG"
+    # The block is a pipeline subshell: its variables are lost, only its status survives.
+    [ "${PIPESTATUS[0]}" = "0" ] || RUN_RC=1
 
     # Block is finished and pushed; tee has closed $TMPLOG. Now copy the log
     # into its tracked location and commit/push it on its own.
     cp "$TMPLOG" "$LOGFILE"
-    sdv_commit_push "PWHL Raw log update (Start: $i End: $i)" $LOGFILE || PUSH_RC=1
+    sdv_commit_push "PWHL Raw log update (Start: $i End: $i)" $LOGFILE || RUN_RC=1
     rm -f "$TMPLOG"
 done
 
-# A rejected push is a FAILED run, not a green one. Release assets upload on a
-# separate path and can succeed while the repo mirror is left stale.
-if [ "${PUSH_RC:-0}" != "0" ]; then
-  echo "::error ::At least one commit failed to reach origin; the repo mirror is stale."
+# A failed scraper or a rejected push is a FAILED run, not a green one. Release assets
+# upload on a separate path and can succeed while the repo mirror is left stale.
+if [ "${RUN_RC:-0}" != "0" ]; then
+  echo "::error ::The R scraper failed or a commit did not reach origin; see the log above."
   exit 1
 fi

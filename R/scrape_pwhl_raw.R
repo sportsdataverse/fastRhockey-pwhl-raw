@@ -791,6 +791,19 @@ download_game <- function(gid, process = TRUE,
 }
 
 
+# fastRhockey has returned schedule ids as integer and, since fall 2026, as character.
+# One type at every write, or the cross-season bind_rows() below cannot combine seasons.
+SCHED_ID_COLS <- c("game_id", "home_team_id", "away_team_id")
+
+.write_sched_parquet <- function(df, path) {
+  tbl <- arrow::arrow_table(df)
+  for (col in intersect(SCHED_ID_COLS, names(df))) {
+    tbl[[col]] <- tbl[[col]]$cast(arrow::int64())
+  }
+  arrow::write_parquet(tbl, path, compression = "gzip")
+}
+
+
 # ═══════════════════════════════════════════════════════════════════════
 # Main loop
 # ═══════════════════════════════════════════════════════════════════════
@@ -828,7 +841,10 @@ for (season_year in season_vector) {
 
   sched <- sched %>%
     dplyr::tibble() %>%
-    dplyr::mutate(season = season_year)
+    dplyr::mutate(
+      season = season_year,
+      dplyr::across(dplyr::any_of(SCHED_ID_COLS), as.integer)
+    )
 
   for (d in c("pwhl/schedules/rds", "pwhl/schedules/parquet")) {
     if (!dir.exists(d)) dir.create(d, recursive = TRUE)
@@ -843,10 +859,7 @@ for (season_year in season_vector) {
   if (nrow(games) == 0) {
     cli::cli_alert_warning("No completed games. Skipping season.")
     saveRDS(sched, glue("pwhl/schedules/rds/pwhl_schedule_{season_year}.rds"))
-    arrow::write_parquet(sched,
-      glue("pwhl/schedules/parquet/pwhl_schedule_{season_year}.parquet"),
-      compression = "gzip"
-    )
+    .write_sched_parquet(sched, glue("pwhl/schedules/parquet/pwhl_schedule_{season_year}.parquet"))
     next
   }
 
@@ -916,10 +929,7 @@ for (season_year in season_vector) {
     )
 
   saveRDS(sched, glue("pwhl/schedules/rds/pwhl_schedule_{season_year}.rds"))
-  arrow::write_parquet(sched,
-    glue("pwhl/schedules/parquet/pwhl_schedule_{season_year}.parquet"),
-    compression = "gzip"
-  )
+  .write_sched_parquet(sched, glue("pwhl/schedules/parquet/pwhl_schedule_{season_year}.parquet"))
 
   n_raw <- length(list.files(PATH_RAW, pattern = "\\.json$"))
   n_final <- length(list.files(PATH_FINAL, pattern = "\\.json$"))
@@ -946,7 +956,7 @@ sched_all <- purrr::map_dfr(sched_files, readRDS) %>%
   dplyr::arrange(dplyr::desc(game_date))
 
 saveRDS(sched_all, "pwhl/pwhl_schedule_master.rds")
-arrow::write_parquet(sched_all, "pwhl/pwhl_schedule_master.parquet", compression = "gzip")
+.write_sched_parquet(sched_all, "pwhl/pwhl_schedule_master.parquet")
 
 cli::cli_alert_success(
   "{nrow(sched_all)} total schedule rows, {sum(sched_all$game_json, na.rm = TRUE)} with final JSON"
