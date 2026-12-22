@@ -2,16 +2,16 @@
 
 ── Processing 2027 PWHL season ─────────────────────────────────────────────────
 ℹ Fetching 2027 PWHL schedule
-2026-12-21 20:18:51.231017: Invalid season or no schedule data available! Try a season from 2023 onwards!
+2026-12-22 03:00:17.408439: Invalid season or no schedule data available! Try a season from 2023 onwards!
 ℹ 25 completed games in schedule
-ℹ Fetching 2027 PWHL schedule✔ Fetched 2027 PWHL schedule [1s]
+ℹ Fetching 2027 PWHL schedule✔ Fetched 2027 PWHL schedule [1.3s]
 
 ℹ Scraping 0 games for 2027
-✔ Scraped 0 games for 2027 [45ms]
+✔ Scraped 0 games for 2027 [49ms]
 
 ℹ Updating 2027 schedule with JSON links
 ✔ 25 of 180 games linked (345 raw, 345 final)
-ℹ Updating 2027 schedule with JSON links✔ Updated 2027 schedule with JSON links [509ms]
+ℹ Updating 2027 schedule with JSON links✔ Updated 2027 schedule with JSON links [684ms]
 
 ℹ Building master schedule
 ✔ 500 total schedule rows, 345 with final JSON
