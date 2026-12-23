@@ -4,8 +4,10 @@ sdv-py #1860 reads the shooter and blocker from the feed, and its second-player 
 taker, the player hit and the goalie going out. Games captured before those have them empty. Each game's payloads are
 parsed again and only an EMPTY field of an ``EVENTS`` row is filled: a full re-parse would also drop the ``skaters_*`` /
 ``strength_state*`` columns and round coordinates differently. An id of 0, the feed's "nobody", counts as empty on
-every row and becomes null. Then rebuild ``pwhl_pbp`` in fastRhockey-pwhl-data::
+every row and becomes null. ``uv.lock`` pins the parser, so refresh it first; an older parser is refused. Then rebuild
+``pwhl_pbp`` in fastRhockey-pwhl-data::
 
+    uv lock --upgrade-package sportsdataverse && uv sync
     PYTHONPATH=python python -m pwhl_raw.fill_pbp_players --dry-run  # count
     PYTHONPATH=python python -m pwhl_raw.fill_pbp_players            # write
 
@@ -63,12 +65,13 @@ def fill(old: list[dict[str, Any]], new: list[dict[str, Any]]) -> Counter[tuple[
     filled: Counter[tuple[str, str]] = Counter()
     for o, n in zip(old, new):
         for k in ("player_id", "player_two_id", "goalie_id"):
-            if o.get(k) in NOBODY and n.get(k) not in NOBODY:
-                o[k] = n.get(k)
+            if o.get(k) in NOBODY:
+                o[k] = None if n.get(k) in NOBODY else n.get(k)
                 filled[o["event"], f"{k} (was 0)"] += 1
         if o["event"] in EVENTS:
             for k in FIELDS:
-                if o.get(k) is None and n.get(k) is not None:
+                nobody = n.get(k) is None or (k.endswith("_id") and n[k] in NOBODY)
+                if o.get(k) is None and not nobody:
                     o[k] = n[k]
                     filled[o["event"], k] += 1
     return filled
@@ -87,7 +90,12 @@ def main(argv: list[str] | None = None) -> int:
         if not final.get("pbp") or not final.get("pbp_raw"):
             continue
         games += 1
-        filled = fill(final["pbp"], reparse(final, int(path.stem)))
+        new = reparse(final, int(path.stem))
+        if new and "goalie_out_id" not in new[0]:
+            sys.exit(
+                "the installed sportsdataverse has no second-player fields: uv lock --upgrade-package sportsdataverse"
+            )
+        filled = fill(final["pbp"], new)
         if filled is None:
             left.append(path.stem)
         elif filled:

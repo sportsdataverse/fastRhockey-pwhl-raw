@@ -1,5 +1,9 @@
 """``fill``: only empty fields, only on the listed event types, never when the rows do not line up."""
 
+import json
+
+import pytest
+from pwhl_raw import fill_pbp_players
 from pwhl_raw.fill_pbp_players import fill
 
 
@@ -42,8 +46,24 @@ def test_an_id_of_zero_is_nobody():
     new = [_row("penalty", player_two_id=None, player_id=8), _row("shot", goalie_id=None), _row("shot", goalie_id=0)]
     filled = fill(old, new)
     assert old[0]["player_two_id"] is None and old[0]["player_id"] == 8 and old[1]["goalie_id"] is None
-    assert old[2]["goalie_id"] == 0  # a parser that still reports 0 changes nothing
-    assert filled == {("penalty", "player_two_id (was 0)"): 1, ("shot", "goalie_id (was 0)"): 1}
+    assert old[2]["goalie_id"] is None  # also when the parser still reports 0
+    assert filled == {("penalty", "player_two_id (was 0)"): 1, ("shot", "goalie_id (was 0)"): 2}
+
+
+def test_an_id_of_zero_is_never_filled_in_but_a_false_goal_is():
+    old = [_row("faceoff", player_two_id=None), _row("shootout", goal=None)]
+    fill(old, [_row("faceoff", player_two_id=0), _row("shootout", goal=False)])
+    assert old[0]["player_two_id"] is None and old[1]["goal"] is False
+
+
+def test_a_parser_without_the_second_player_fields_is_refused(tmp_path, monkeypatch):
+    path = tmp_path / "7.json"
+    path.write_text(json.dumps({"pbp": [_row("faceoff", player_two_id=0)], "pbp_raw": {"x": 1}}), encoding="utf-8")
+    before = path.read_bytes()
+    monkeypatch.setattr(fill_pbp_players, "reparse", lambda final, gid: [_row("faceoff")])
+    with pytest.raises(SystemExit, match="uv lock --upgrade-package"):
+        fill_pbp_players.main(["--final-dir", str(tmp_path)])
+    assert path.read_bytes() == before
 
 
 def test_a_game_whose_rows_moved_is_left_alone():
