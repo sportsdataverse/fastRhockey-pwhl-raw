@@ -1,9 +1,10 @@
-"""Fill empty shooter, goalie, team and blocker fields in the saved plays of every captured game. No network.
+"""Fill empty player, goalie and team fields in the saved plays of every captured game. No network.
 
-sdv-py #1860 reads them from the feed; games captured before it have them empty. Each game's payloads are parsed
-again and only an EMPTY field of a ``blocked_shot``, ``shootout`` or ``penaltyshot`` row is filled: a full re-parse
-would also drop the ``skaters_*`` / ``strength_state*`` columns and round coordinates differently. Then rebuild
-``pwhl_pbp`` in fastRhockey-pwhl-data::
+sdv-py #1860 reads the shooter and blocker from the feed, and its second-player change reads the visiting faceoff
+taker, the player hit and the goalie going out. Games captured before those have them empty. Each game's payloads are
+parsed again and only an EMPTY field of an ``EVENTS`` row is filled: a full re-parse would also drop the ``skaters_*`` /
+``strength_state*`` columns and round coordinates differently. An id of 0, the feed's "nobody", counts as empty on
+every row and becomes null. Then rebuild ``pwhl_pbp`` in fastRhockey-pwhl-data::
 
     PYTHONPATH=python python -m pwhl_raw.fill_pbp_players --dry-run  # count
     PYTHONPATH=python python -m pwhl_raw.fill_pbp_players            # write
@@ -22,14 +23,15 @@ from typing import Any
 
 from pwhl_raw.client import cast_ids_int64
 
-EVENTS = {"blocked_shot", "shootout", "penaltyshot"}
+EVENTS = {"blocked_shot", "shootout", "penaltyshot", "faceoff", "hit", "goalie_change"}
 FIELDS = [
     "team_id",
     "player_team_id",
     "goal",
     *(f"{who}_{part}" for who in ("player", "player_two") for part in ("id", "name_first", "name_last", "position")),
-    *(f"goalie_{part}" for part in ("id", "first", "last")),
+    *(f"{who}_{part}" for who in ("goalie", "goalie_out") for part in ("id", "first", "last")),
 ]
+NOBODY = (0, "0")
 
 
 def reparse(final: dict[str, Any], gid: int) -> list[dict[str, Any]]:
@@ -60,6 +62,10 @@ def fill(old: list[dict[str, Any]], new: list[dict[str, Any]]) -> Counter[tuple[
         return None
     filled: Counter[tuple[str, str]] = Counter()
     for o, n in zip(old, new):
+        for k in ("player_id", "player_two_id", "goalie_id"):
+            if o.get(k) in NOBODY and n.get(k) not in NOBODY:
+                o[k] = n.get(k)
+                filled[o["event"], f"{k} (was 0)"] += 1
         if o["event"] in EVENTS:
             for k in FIELDS:
                 if o.get(k) is None and n.get(k) is not None:
