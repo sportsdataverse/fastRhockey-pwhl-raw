@@ -182,7 +182,7 @@ Every numbered pipeline stage in `python/` (auto-listed; run subsets with the `s
   ```
 
 - **Secrets (names only):** `SDV_GH_TOKEN` lets the trigger workflow start the build in `fastRhockey-pwhl-data`; the built-in `GITHUB_TOKEN` commits to this repository.
-- Contributions are welcome: see [CONTRIBUTING.md](CONTRIBUTING.md).
+- Contributions are welcome. [CONTRIBUTING.md](CONTRIBUTING.md) has the commit and pull request rules; run the checks above instead of its R package steps.
 
 ## **The SportsDataverse**
 
