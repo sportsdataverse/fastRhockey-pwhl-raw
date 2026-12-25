@@ -1,18 +1,24 @@
-# fastRhockey-pwhl-raw
+# **fastRhockey-pwhl-raw** <a href='https://fastRhockey.sportsdataverse.org/'><img alt="fastRhockey hex logo" src='https://raw.githubusercontent.com/sportsdataverse/fastRhockey/main/logo.png' align="right" width="20%" min-width="100px"/></a>
 
-Raw PWHL game JSON data scraped from the HockeyTech API via [fastRhockey](https://github.com/sportsdataverse/fastRhockey).
+**Raw PWHL data: one JSON file per game plus season schedules, saved daily in season from HockeyTech and built into tables by `fastRhockey-pwhl-data`.**
 
-```mermaid
-  graph LR;
-    A[fastRhockey-pwhl-raw]-->B[fastRhockey-pwhl-data];
-    B[fastRhockey-pwhl-data]-->C1[pwhl_pbp];
-    B[fastRhockey-pwhl-data]-->C2[pwhl_player_boxscores];
-    B[fastRhockey-pwhl-data]-->C3[pwhl_rosters];
-    B[fastRhockey-pwhl-data]-->C4[pwhl_schedules];
+<!-- badges: start -->
 
-```
+[![daily scrape](https://img.shields.io/github/actions/workflow/status/sportsdataverse/fastRhockey-pwhl-raw/scrape_pwhl_raw.yml?branch=main&label=daily%20scrape&logo=github&style=for-the-badge)](https://github.com/sportsdataverse/fastRhockey-pwhl-raw/actions/workflows/scrape_pwhl_raw.yml?query=branch%3Amain)
+[![tests](https://img.shields.io/github/actions/workflow/status/sportsdataverse/fastRhockey-pwhl-raw/tests.yml?branch=main&label=tests&logo=github&style=for-the-badge)](https://github.com/sportsdataverse/fastRhockey-pwhl-raw/actions/workflows/tests.yml?query=branch%3Amain)
+[![orphan scripts](https://img.shields.io/github/actions/workflow/status/sportsdataverse/fastRhockey-pwhl-raw/orphan_scripts.yml?branch=main&label=orphan%20scripts&logo=github&style=for-the-badge)](https://github.com/sportsdataverse/fastRhockey-pwhl-raw/actions/workflows/orphan_scripts.yml?query=branch%3Amain)
+[![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-blue.svg?style=for-the-badge)](https://github.com/sportsdataverse/fastRhockey-pwhl-raw/blob/main/LICENSE)
+[![Contributors](https://img.shields.io/github/contributors/sportsdataverse/fastRhockey-pwhl-raw?style=for-the-badge)](https://github.com/sportsdataverse/fastRhockey-pwhl-raw/graphs/contributors)
+[![GitHub stars](https://img.shields.io/github/stars/sportsdataverse/fastRhockey-pwhl-raw?logo=github&style=for-the-badge)](https://github.com/sportsdataverse/fastRhockey-pwhl-raw)
+[![X Follow](https://img.shields.io/twitter/follow/SportsDataverse?color=blue&label=%40SportsDataverse&logo=x&style=for-the-badge)](https://x.com/SportsDataverse)
 
-## fastRhockey PWHL workflow diagram
+<!-- badges: end -->
+
+## **fastRhockey PWHL workflow diagram**
+
+This repository saves what HockeyTech's feeds return for the PWHL, one JSON file per game. [`fastRhockey-pwhl-data`](https://github.com/sportsdataverse/fastRhockey-pwhl-data)
+compiles those files into one table per season and publishes them as GitHub releases on
+[`sportsdataverse-data`](https://github.com/sportsdataverse/sportsdataverse-data/releases).
 
 ```mermaid
 flowchart TB;
@@ -48,16 +54,52 @@ flowchart TB;
 
 ```
 
-## sportsdataverse-data releases
+## **What it produces**
 
-| Release tag | Content |
-|-----|---------|
-| [`pwhl_pbp`](https://github.com/sportsdataverse/sportsdataverse-data/releases/tag/pwhl_pbp) | PWHL play-by-play data |
-| [`pwhl_player_boxscores`](https://github.com/sportsdataverse/sportsdataverse-data/releases/tag/pwhl_player_boxscores) | PWHL player box scores (skaters + goalies) |
-| [`pwhl_rosters`](https://github.com/sportsdataverse/sportsdataverse-data/releases/tag/pwhl_rosters) | PWHL rosters |
-| [`pwhl_schedules`](https://github.com/sportsdataverse/sportsdataverse-data/releases/tag/pwhl_schedules) | PWHL schedules |
+The files are committed here. This repository publishes no releases. A season is the year it ends in: 2027 is
+2026-27. Seasons start in 2023-24.
 
-## Repository layout
+| Folder or file | What it holds |
+|---|---|
+| `pwhl/pwhl_schedule_master.parquet` | Every game of every season, in one table |
+| `pwhl/schedules/` | One schedule per season |
+| `pwhl/json/raw/` | Each game as HockeyTech returned it, one file per game id |
+| `pwhl/json/final/` | Each game after cleaning. The build reads these |
+
+### **Data sources**
+
+- **HockeyTech statviewfeed** — play-by-play, game summary, schedule
+- **HockeyTech gc feed** — game center summary (scoring, penalties, shots, three stars)
+- **HockeyTech modulekit** — game shifts (`view=gameshifts`)
+
+## **Usage**
+
+### **Use the data**
+
+Most people want the finished tables, not these files. [`fastRhockey`](https://fastRhockey.sportsdataverse.org/) loads them in R, and
+[`sportsdataverse`](https://py.sportsdataverse.org/) loads them in Python. To read one stored game yourself:
+
+```python
+import requests
+
+base = "https://raw.githubusercontent.com/sportsdataverse/fastRhockey-pwhl-raw/main"
+game = requests.get(f"{base}/pwhl/json/final/98.json").json()
+```
+
+Other game ids are in `pwhl/pwhl_schedule_master.parquet`.
+
+### **Run the scrapers**
+
+| Command | What it does |
+|---|---|
+| `bash scripts/daily_pwhl_scraper.sh -s 2027 -e 2027` | Scrapes the season's schedule and games, commits and **pushes** |
+| `bash scripts/daily_pwhl_scraper.sh -s 2027 -e 2027 -r FALSE` | The same, skipping games already saved |
+| `bash scripts/pwhl_raw.sh` | Runs the numbered stages in order; add stage numbers to run a few |
+
+- **Reprocess or recreate:** `-r TRUE`, the default, fetches every game of the season again. Use `-r FALSE` to resume a run that stopped.
+- **A push to `main` starts the PWHL data build** through `fastRhockey_pwhl_data_trigger.yml`. Put `[skip ci]` in the message of a commit that changes no data.
+
+## **Repository layout**
 
 <!-- BEGIN GENERATED: layout -->
 
@@ -84,13 +126,7 @@ fastRhockey-pwhl-raw/
 
 <!-- END GENERATED: layout -->
 
-## Data Sources
-
-- **HockeyTech statviewfeed** — play-by-play, game summary, schedule
-- **HockeyTech gc feed** — game center summary (scoring, penalties, shots, three stars)
-- **HockeyTech modulekit** — game shifts (`view=gameshifts`)
-
-## Reports & explainers
+## **Reports & explainers**
 
 <!-- BEGIN GENERATED: reports -->
 
@@ -100,7 +136,7 @@ fastRhockey-pwhl-raw/
 
 <!-- END GENERATED: reports -->
 
-## Automation & status
+## **Automation & status**
 
 <!-- BEGIN GENERATED: status -->
 
@@ -113,28 +149,21 @@ fastRhockey-pwhl-raw/
 - **Scraping workflow** runs daily during the PWHL season (Nov-May)
 - On push, triggers the [fastRhockey-pwhl-data](https://github.com/sportsdataverse/fastRhockey-pwhl-data) repo to compile datasets
 
-## Related repositories
-
-[fastRhockey-pwhl-raw data repository (source: HockeyTech API)](https://github.com/sportsdataverse/fastRhockey-pwhl-raw)
-
-[fastRhockey-pwhl-data repository (source: HockeyTech API)](https://github.com/sportsdataverse/fastRhockey-pwhl-data)
-
-[fastRhockey-nhl-raw data repository (source: NHL API)](https://github.com/sportsdataverse/fastRhockey-nhl-raw)
-
-[fastRhockey-nhl-data repository (source: NHL API)](https://github.com/sportsdataverse/fastRhockey-nhl-data)
-
-[fastRhockey-data legacy repository (archived; sources: NHL Stats API + PHF)](https://github.com/sportsdataverse/fastRhockey-data)
-
-## Part of the [SportsDataverse](https://sportsdataverse.org/)
-
-## Consumers
+## **Consumers**
 
 The packages that read what this repo produces:
 
-- **R:** [fastRhockey](https://fastRhockey.sportsdataverse.org) — docs at <https://fastRhockey.sportsdataverse.org>
-- **Python:** [`sportsdataverse.pwhl`](https://github.com/sportsdataverse/sportsdataverse-py) — docs at <https://py.sportsdataverse.org>
+- **R:** [fastRhockey](https://fastRhockey.sportsdataverse.org): docs at <https://fastRhockey.sportsdataverse.org>
+- **Python:** [`sportsdataverse.pwhl`](https://github.com/sportsdataverse/sportsdataverse-py): docs at <https://py.sportsdataverse.org>
 
-## Stage inventory
+Related repositories:
+
+- [fastRhockey-pwhl-data repository (source: HockeyTech API)](https://github.com/sportsdataverse/fastRhockey-pwhl-data)
+- [fastRhockey-nhl-raw data repository (source: NHL API)](https://github.com/sportsdataverse/fastRhockey-nhl-raw)
+- [fastRhockey-nhl-data repository (source: NHL API)](https://github.com/sportsdataverse/fastRhockey-nhl-data)
+- [fastRhockey-data legacy repository (archived; sources: NHL Stats API + PHF)](https://github.com/sportsdataverse/fastRhockey-data)
+
+## **Stage inventory**
 
 Every numbered pipeline stage in `python/` (auto-listed; run subsets with the `scripts/*.sh` drivers by number or name):
 
@@ -142,7 +171,78 @@ Every numbered pipeline stage in `python/` (auto-listed; run subsets with the `s
 - `python/pwhl_raw_02_games.py`
 - `python/pwhl_raw_03_link_master.py`
 
-## License
+## **Maintainer setup**
+
+- **Python 3 with [uv](https://docs.astral.sh/uv/).** These are the checks `tests.yml` runs:
+
+  ```sh
+  uv sync --frozen --dev
+  uv run pytest -q
+  uv run ruff check tests
+  ```
+
+- **Secrets (names only):** `SDV_GH_TOKEN` lets the trigger workflow start the build in `fastRhockey-pwhl-data`; the built-in `GITHUB_TOKEN` commits to this repository.
+- Contributions are welcome: see [CONTRIBUTING.md](CONTRIBUTING.md).
+
+## **The SportsDataverse**
+
+`fastRhockey-pwhl-raw` is part of the [SportsDataverse](https://sportsdataverse.org/), a set of
+open-source packages for sports data. It stores the raw PWHL data behind the tables that `fastRhockey` and the Python package load.
+
+| Package | Sport / Scope |
+|---|---|
+| [**cfbfastR**](https://cfbfastR.sportsdataverse.org/) | College football |
+| [**hoopR**](https://hoopR.sportsdataverse.org/) | Men's basketball (NBA and NCAA) |
+| [**wehoop**](https://wehoop.sportsdataverse.org/) | Women's basketball (WNBA and NCAA) |
+| [**fastRhockey**](https://fastRhockey.sportsdataverse.org/) | Hockey (NHL and PWHL) |
+| [**baseballr**](https://billpetti.github.io/baseballr/) | Baseball (MLB, MiLB, NCAA) |
+| [**softballR**](https://github.com/sportsdataverse/softballR) | College softball |
+| [**oddsapiR**](https://oddsapiR.sportsdataverse.org/) | Sports betting odds |
+| [**recruitR**](https://recruitR.sportsdataverse.org/) | College football recruiting |
+| [**usfootballR**](https://usfootballR.sportsdataverse.org/) | US soccer |
+| [**cfbseedR**](https://cfbseedR.sportsdataverse.org/) · [**cfb4th**](https://cfb4th.sportsdataverse.org/) | CFB playoff simulation · fourth-down decisions |
+| [**cfbplotR**](https://cfbplotR.sportsdataverse.org/) · [**sdvplotR**](https://sdvplotR.sportsdataverse.org/) · [**sportyR**](https://sportyR.sportsdataverse.org/) | Logos, colors, tables · playing surfaces |
+| [**sportsdataverse-R**](https://r.sportsdataverse.org/) | Umbrella R metapackage |
+| [**sportsdataverse-py**](https://py.sportsdataverse.org/) · [**sportsdataverse.js**](https://js.sportsdataverse.org/) | Python and Node.js |
+
+See the full ecosystem at [sportsdataverse.org](https://sportsdataverse.org/).
+
+## **Follow the [SportsDataverse](https://x.com/SportsDataverse) on X and star this repo**
+
+[![X Follow](https://img.shields.io/twitter/follow/SportsDataverse?color=blue&label=%40SportsDataverse&logo=x&style=for-the-badge)](https://x.com/SportsDataverse)
+
+[![GitHub stars](https://img.shields.io/github/stars/sportsdataverse/fastRhockey-pwhl-raw.svg?color=eee&logo=github&style=for-the-badge&label=Star%20fastRhockey--pwhl--raw&maxAge=2592000)](https://github.com/sportsdataverse/fastRhockey-pwhl-raw)
+
+## **Our Authors**
+
+- [Ben Howell](https://x.com/BenHowell71)
+  <a href="https://x.com/BenHowell71" target="blank"><img src="https://img.shields.io/twitter/follow/BenHowell71?color=blue&label=%40BenHowell71&logo=x&style=for-the-badge" alt="@BenHowell71" /></a>
+  <a href="https://github.com/BenHowell71" target="blank"><img src="https://img.shields.io/github/followers/BenHowell71?color=eee&logo=Github&style=for-the-badge" alt="@BenHowell71" /></a>
+
+- [Saiem Gilani](https://x.com/saiemgilani)
+  <a href="https://x.com/saiemgilani" target="blank"><img src="https://img.shields.io/twitter/follow/saiemgilani?color=blue&label=%40saiemgilani&logo=x&style=for-the-badge" alt="@saiemgilani" /></a>
+  <a href="https://github.com/saiemgilani" target="blank"><img src="https://img.shields.io/github/followers/saiemgilani?color=eee&logo=Github&style=for-the-badge" alt="@saiemgilani" /></a>
+
+Contributor: [Alyssa Longmuir](https://x.com/alyssastweeting).
+
+## **Code of Conduct**
+
+This project has a [Code of Conduct](CODE_OF_CONDUCT.md). By contributing, you agree to follow it.
+
+## **Citations**
+
+To cite this data in publications, please use:
+
+```bibtex
+@misc{fastRhockey_pwhl_raw,
+  author = {Howell, Ben and Gilani, Saiem},
+  title = {fastRhockey-pwhl-raw: raw PWHL data for the SportsDataverse},
+  url = {https://github.com/sportsdataverse/fastRhockey-pwhl-raw},
+  year = {2026}
+}
+```
+
+## **License**
 
 The data in this repository and its releases is licensed under the [Creative Commons Attribution 4.0 International license (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/); see [LICENSE](LICENSE). You may share and adapt SportsDataverse's part of it for any purpose, including commercially, as long as you give credit. Suggested credit: "Data: SportsDataverse (sportsdataverse.org), CC BY 4.0."
 
