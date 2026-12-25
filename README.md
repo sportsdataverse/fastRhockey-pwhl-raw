@@ -94,7 +94,7 @@ Other game ids are in `pwhl/pwhl_schedule_master.parquet`.
 |---|---|
 | `bash scripts/daily_pwhl_scraper.sh -s 2027 -e 2027` | Scrapes the season's schedule and games, commits and **pushes** |
 | `bash scripts/daily_pwhl_scraper.sh -s 2027 -e 2027 -r FALSE` | The same, skipping games already saved |
-| `bash scripts/pwhl_raw.sh` | Runs the numbered stages in order; add stage numbers to run a few |
+| `PWHL_RAW_ARGS="-s 2027 -e 2027" bash scripts/pwhl_raw.sh 01` | Runs the numbered stages you name and commits nothing |
 
 - **Reprocess or recreate:** `-r TRUE`, the default, fetches every game of the season again. Use `-r FALSE` to resume a run that stopped.
 - **A push to `main` starts the PWHL data build** through `fastRhockey_pwhl_data_trigger.yml`. Put `[skip ci]` in the message of a commit that changes no data.
