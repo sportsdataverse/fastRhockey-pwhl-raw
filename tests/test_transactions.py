@@ -22,7 +22,9 @@ def test_post_dates_and_seasons():
     dates = {
         "news/2026/january/09/charges-ahola-activated": "2026-01-09",
         "teams/boston-fleet/news/2026/february/13/fleet-activate-brengman": "2026-02-13",
+        "news/teams/montreal-victoire/2026/april/01/victoire-activate-ambrose": "2026-04-01",
         "news/2026/february/26VICTOIRE-ELEVATE-GIAQUINTO": "2026-02-26",
+        "teams/montreal-victoire/equipes/victoire-de-montreal/news/2026/january/04/LINA-LJUNGBLOM": "2026-01-04",
         "news/2024/june/31/x": "2024-06-30",
         "news/2026/december/5-things-to-know": None,
         "transactions": None,

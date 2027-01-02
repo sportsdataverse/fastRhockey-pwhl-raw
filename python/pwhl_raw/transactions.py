@@ -34,8 +34,9 @@ MONTHS = {
         "january february march april may june july august september october november december".split(), 1
     )
 }
-# /en/news/2026/january/09/slug, /en/teams/<team>/news/2026/april/01/slug, and a few with no slash after the day
-POST_URL = re.compile(r"/en/(?:teams/[^/]+/)?news/(\d{4})/([a-z]+)/(\d{1,2})(?=[/A-Z])")
+# Typed by hand, so in many shapes: /en/news/2026/january/09/slug, /en/teams/<team>/news/2026/...,
+# /en/news/teams/<team>/2026/..., and a few with no slash after the day.
+POST_URL = re.compile(r"/en/(?=.*\bnews/).*?/(\d{4})/([a-z]+)/(\d{1,2})(?=[/A-Z])")
 STATUS = re.compile(
     r"\bLTIR\b|injur(?:ed|y)[\s-]+reserve|reserve player|day[\s-]to[\s-]day|activat(?:ed|es|ion)\b.*\b(?:roster|reserve)",
     re.I,
