@@ -1,0 +1,3214 @@
+{
+ "season": 2027,
+ "url": "https://www.thepwhl.com/en/transactions",
+ "tables": [
+  {
+   "section": "OPEN SIGNING PERIOD (PHASE 6) SIGNINGS",
+   "heading": "OPEN SIGNING PERIOD (PHASE 6) SIGNINGS",
+   "columns": [
+    "Team",
+    "Player",
+    "Position",
+    "Previous Team",
+    "Contract Type",
+    "Date"
+   ],
+   "rows": [
+    [
+     "San Jose Sea Lions",
+     "Emily Zumwinkle",
+     "D",
+     "Seattle Torrent",
+     "10-Day Contract",
+     "December 29, 2026"
+    ],
+    [
+     "Ottawa Charge",
+     "Emmy Fecteau",
+     "F",
+     "San Jose Sea Lions",
+     "10-Day Contract",
+     "December 29, 2026"
+    ],
+    [
+     "Ottawa Charge",
+     "Anneke Rankila",
+     "F",
+     "San Jose Sea Lions",
+     "10-Day Contract",
+     "December 28, 2026"
+    ],
+    [
+     "Ottawa Charge",
+     "Lyndsy Acheson",
+     "D",
+     "University of Waterloo (U Sports)",
+     "One-Year Standard Player Agreement",
+     "December 28, 2026"
+    ],
+    [
+     "Montréal Victoire",
+     "Jessymaude Drapeau",
+     "F",
+     "Concordia University (U Sports)",
+     "One-Year Standard Player Agreement",
+     "December 15, 2026"
+    ],
+    [
+     "San Jose Sea Lions",
+     "Anneke Rankila",
+     "F",
+     "Toronto Sceptres",
+     "10-Day Contract",
+     "December 14, 2026"
+    ],
+    [
+     "San Jose Sea Lions",
+     "Emmy Fecteau",
+     "F",
+     "New York Sirens",
+     "10-Day Contract",
+     "December 14, 2026"
+    ],
+    [
+     "Seattle Torrent",
+     "Hannah Murphy",
+     "G",
+     "Seattle Torrent",
+     "One-Year Standard Player Agreement Extension",
+     "December 11, 2026"
+    ],
+    [
+     "Seattle Torrent",
+     "Anna Wilgren",
+     "D",
+     "Seattle Torrent",
+     "One-Year Standard Player Agreement Extension",
+     "December 11, 2026"
+    ],
+    [
+     "Minnesota Frost",
+     "Sidney Morin",
+     "D",
+     "Minnesota Frost",
+     "One-Year Standard Player Agreement Extension",
+     "December 9, 2026"
+    ],
+    [
+     "New York Sirens",
+     "Naomi Boucher",
+     "F",
+     "Yale University (NCAA)",
+     "One-Year Standard Player Agreement",
+     "December 8, 2026"
+    ],
+    [
+     "Boston Fleet",
+     "Liz Schepers",
+     "F",
+     "Boston Fleet",
+     "Two-Year Standard Player Agreement Extension",
+     "December 8, 2026"
+    ],
+    [
+     "Montréal Victoire",
+     "Gabrielle De Serres",
+     "D",
+     "French National Team",
+     "10-Day Contract",
+     "December 8, 2026"
+    ],
+    [
+     "San Jose Sea Lions",
+     "Ava Rinker",
+     "D",
+     "Minnesota Frost",
+     "One-Year Standard Player Agreement",
+     "December 4, 2026"
+    ],
+    [
+     "San Jose Sea Lions",
+     "Katina Duscio",
+     "D",
+     "University of Waterloo (NCAA)",
+     "One-Year Standard Player Agreement",
+     "December 4, 2026"
+    ],
+    [
+     "San Jose Sea Lions",
+     "Stephanie Bourque",
+     "D",
+     "Union College (NCAA)",
+     "One-Year Standard Player Agreement",
+     "December 4, 2026"
+    ],
+    [
+     "San Jose Sea Lions",
+     "Rhea Hicks",
+     "F",
+     "Clarkson University (NCAA)",
+     "One-Year Standard Player Agreement",
+     "December 4, 2026"
+    ],
+    [
+     "Vegas Vanguards",
+     "Lauren Bench",
+     "G",
+     "Minnesota Frost",
+     "One-Year Standard Player Agreement",
+     "December 4, 2026"
+    ],
+    [
+     "Vegas Vanguards",
+     "Maya Labad",
+     "F",
+     "Montréal Victoire",
+     "One-Year Standard Player Agreement",
+     "December 4, 2026"
+    ],
+    [
+     "Montréal Victoire",
+     "Maria Batalova",
+     "D",
+     "Agidel Ufa (ZhHL)",
+     "One-Year Standard Player Agreement",
+     "December 4, 2026"
+    ],
+    [
+     "Montréal Victoire",
+     "Sam Isbell",
+     "D",
+     "Montréal Victoire",
+     "One-Year Standard Player Agreement",
+     "December 4, 2026"
+    ],
+    [
+     "Montréal Victoire",
+     "Hayley Macleod",
+     "G",
+     "Ohio State University (NCAA)",
+     "One-Year Standard Player Agreement",
+     "December 4, 2026"
+    ],
+    [
+     "Montréal Victoire",
+     "Erica Rieder",
+     "D",
+     "Luleå HF (SDHL)",
+     "One-Year Standard Player Agreement",
+     "December 4, 2026"
+    ],
+    [
+     "Montréal Victoire",
+     "Zoe Uens",
+     "D",
+     "Quinnipiac University (NCAA)",
+     "One-Year Standard Player Agreement",
+     "December 4, 2026"
+    ],
+    [
+     "Montréal Victoire",
+     "Avi Adam",
+     "F",
+     "Cornell University (NCAA)",
+     "One-Year Standard Player Agreement",
+     "December 4, 2026"
+    ],
+    [
+     "Toronto Sceptres",
+     "Lotti Odnoga",
+     "D",
+     "Skellefteå AIK (SDHL)",
+     "One-Year Standard Player Agreement",
+     "December 4, 2026"
+    ],
+    [
+     "Toronto Sceptres",
+     "Michelle Löwenhielm",
+     "F",
+     "Färjestad BK (SDHL)",
+     "One-Year Standard Player Agreement",
+     "December 4, 2026"
+    ],
+    [
+     "Toronto Sceptres",
+     "Hanna Baskin",
+     "D",
+     "Toronto Sceptres",
+     "One-Year Standard Player Agreement",
+     "December 4, 2026"
+    ],
+    [
+     "Toronto Sceptres",
+     "Jane Kuehl",
+     "F",
+     "Princeton University (NCAA)",
+     "One-Year Standard Player Agreement",
+     "December 4, 2026"
+    ],
+    [
+     "Toronto Sceptres",
+     "Brooke Disher",
+     "D",
+     "Ohio State University (NCAA)",
+     "One-Year Standard Player Agreement",
+     "December 4, 2026"
+    ],
+    [
+     "Toronto Sceptres",
+     "Jamie Nelson",
+     "F",
+     "University of Minnesota (NCAA)",
+     "Two-Year Standard Player Agreement",
+     "December 4, 2026"
+    ],
+    [
+     "Minnesota Frost",
+     "Hope Walinski",
+     "G",
+     "Providence College (NCAA)",
+     "One-Year Standard Player Agreement",
+     "December 4, 2026"
+    ],
+    [
+     "Minnesota Frost",
+     "Lilli Welcke",
+     "F",
+     "Boston University (NCAA)",
+     "One-Year Standard Player Agreement",
+     "December 4, 2026"
+    ],
+    [
+     "Minnesota Frost",
+     "Lara Beecher",
+     "F",
+     "Clarkson University (NCAA)",
+     "One-Year Standard Player Agreement",
+     "December 4, 2026"
+    ],
+    [
+     "Minnesota Frost",
+     "Tova Henderson",
+     "D",
+     "University of Minnesota Duluth (NCAA)",
+     "Three-Year Standard Player Agreement",
+     "December 4, 2026"
+    ],
+    [
+     "Boston Fleet",
+     "Abby Hornung",
+     "G",
+     "College of the Holy Cross (NCAA)",
+     "One-Year Standard Player Agreement",
+     "December 4, 2026"
+    ],
+    [
+     "Boston Fleet",
+     "Vivian Hinch",
+     "D",
+     "St. Francis Xavier University (U Sports)",
+     "One-Year Standard Player Agreement",
+     "December 4, 2026"
+    ],
+    [
+     "Boston Fleet",
+     "Maeve Kelly",
+     "D",
+     "Boston University (NCAA)",
+     "One-Year Standard Player Agreement",
+     "December 4, 2026"
+    ],
+    [
+     "Boston Fleet",
+     "Jenna Goodwin",
+     "F",
+     "Frölunda HC (SDHL)",
+     "One-Year Standard Player Agreement",
+     "December 4, 2026"
+    ],
+    [
+     "Boston Fleet",
+     "Jaden Bogden",
+     "F",
+     "Northeastern University (NCAA)",
+     "One-Year Standard Player Agreement",
+     "December 4, 2026"
+    ],
+    [
+     "New York Sirens",
+     "Sarah Bujold",
+     "F",
+     "New York Sirens",
+     "One-Year Standard Player Agreement",
+     "December 4, 2026"
+    ],
+    [
+     "New York Sirens",
+     "Katelyn Roberts",
+     "F",
+     "Yale University (NCAA)",
+     "Three-Year Standard Player Agreement",
+     "December 4, 2026"
+    ],
+    [
+     "New York Sirens",
+     "Carina DiAntonio",
+     "F",
+     "Penn State University (NCAA)",
+     "One-Year Standard Player Agreement",
+     "December 4, 2026"
+    ],
+    [
+     "Hamilton Havoc",
+     "Elise Hugens",
+     "G",
+     "University of British Columbia (U Sports)",
+     "One-Year Standard Player Agreement",
+     "December 4, 2026"
+    ],
+    [
+     "Hamilton Havoc",
+     "Meredith Jensen",
+     "D",
+     "Dartmouth College (NCAA)",
+     "One-Year Standard Player Agreement",
+     "December 4, 2026"
+    ],
+    [
+     "Hamilton Havoc",
+     "Payten Evans",
+     "D",
+     "Mercyhurst University (NCAA)",
+     "One-Year Standard Player Agreement",
+     "December 4, 2026"
+    ],
+    [
+     "Hamilton Havoc",
+     "Sara Stewart",
+     "F",
+     "Colgate University (NCAA)",
+     "One-Year Standard Player Agreement",
+     "December 4, 2026"
+    ],
+    [
+     "Vancouver Goldeneyes",
+     "Alexie Guay",
+     "D",
+     "Färjestad BK (SDHL)",
+     "One-Year Standard Player Agreement",
+     "December 3, 2026"
+    ],
+    [
+     "Vancouver Goldeneyes",
+     "Thea Johansson",
+     "F",
+     "University of Minnesota Duluth (NCAA)",
+     "Two-Year Standard Player Agreement",
+     "December 3, 2026"
+    ],
+    [
+     "Detroit Clutch",
+     "Vanessa Upson",
+     "F",
+     "Minnesota Forst",
+     "One-Year Standard Player Agreement",
+     "December 3, 2026"
+    ],
+    [
+     "Detroit Clutch",
+     "MK O'Brien",
+     "F",
+     "University of Minnesota Duluth (NCAA)",
+     "One-Year Standard Player Agreement",
+     "December 3, 2026"
+    ],
+    [
+     "Detroit Clutch",
+     "Kira Juodikis",
+     "F",
+     "New York Sirens",
+     "One-Year Standard Player Agreement",
+     "December 3, 2026"
+    ],
+    [
+     "Detroit Clutch",
+     "Gabby Jones",
+     "F",
+     "Rögle BK (NDHL)",
+     "One-Year Standard Player Agreement",
+     "December 3, 2026"
+    ],
+    [
+     "Detroit Clutch",
+     "Sena Catterall",
+     "F",
+     "Clarkson University (NCAA)",
+     "One-Year Standard Player Agreement",
+     "December 3, 2026"
+    ],
+    [
+     "Detroit Clutch",
+     "Michelle Pasiechnyk",
+     "G",
+     "Boston University (NCAA)",
+     "One-Year Standard Player Agreement",
+     "December 3, 2026"
+    ],
+    [
+     "Detroit Clutch",
+     "Jessica Adolfsson",
+     "D",
+     "Ottawa Charge",
+     "One-Year Standard Player Agreement",
+     "December 3, 2026"
+    ],
+    [
+     "Vegas Vanguards",
+     "Olivia Zafuto",
+     "D",
+     "Boston Fleet",
+     "One-Year Standard Player Agreement",
+     "December 3, 2026"
+    ],
+    [
+     "Toronto Sceptres",
+     "Emma Gentry",
+     "F",
+     "Toronto Sceptres",
+     "Two-Year Standard Player Agreement Extension",
+     "December 2, 2026"
+    ],
+    [
+     "Ottawa Charge",
+     "Mathea Fischer",
+     "F",
+     "SDE HF (SDHL)",
+     "One-Year Standard Player Agreement",
+     "December, 2 2026"
+    ],
+    [
+     "Ottawa Charge",
+     "Annalise Wong",
+     "F",
+     "University of British Columbia (Canada West)",
+     "One-Year Standard Player Agreement",
+     "December 2, 2026"
+    ],
+    [
+     "Ottawa Charge",
+     "Madison Mashuga",
+     "F",
+     "Färjestad BK (SDHL)",
+     "One-Year Standard Player Agreement",
+     "December 2, 2026"
+    ],
+    [
+     "New York Sirens",
+     "Grace Wolfe",
+     "D",
+     "St. Cloud State University (NCAA)",
+     "One-Year Standard Player Agreement",
+     "December 1, 2026"
+    ],
+    [
+     "New York Sirens",
+     "Elisa Holopainen",
+     "F",
+     "Frölunda HC (SDHL)",
+     "One-Year Standard Player Agreement",
+     "December 1, 2026"
+    ],
+    [
+     "Vancouver Goldeneyes",
+     "Jules Constantinople",
+     "D",
+     "Northeastern University (NCAA)",
+     "Two-Year Standard Player Agreement",
+     "November 30, 2026"
+    ],
+    [
+     "Hamilton Havoc",
+     "Emma-Sofie Nordström",
+     "G",
+     "St. Lawerence University (NCAA)",
+     "One-Year Standard Player Agreement",
+     "November 30, 2026"
+    ],
+    [
+     "Hamilton Havoc",
+     "Mya Vaslet",
+     "F",
+     "Penn State University (NCAA)",
+     "One-Year Standard Player Agreement",
+     "November 30, 2026"
+    ],
+    [
+     "Hamilton Havoc",
+     "Megan Woodsworth",
+     "F",
+     "University of Connecticut (NCAA)",
+     "One-Year Standard Player Agreement",
+     "November 30, 2026"
+    ],
+    [
+     "Hamilton Havoc",
+     "Elyssa Biederman",
+     "F",
+     "Colgate University (NCAA)",
+     "One-Year Standard Player Agreement",
+     "November 30, 2026"
+    ],
+    [
+     "Vancouver Goldeneyes",
+     "Marlène Boissonnault",
+     "G",
+     "Minnesota Frost",
+     "One-Year Standard Player Agreement via Waivers",
+     "November 30, 2026"
+    ],
+    [
+     "Minnesota Frost",
+     "Maddie Posick",
+     "D",
+     "Djurgårdens IF (SHL)",
+     "One-Year Standard Player Agreement",
+     "November 29, 2026"
+    ],
+    [
+     "Minnesota Frost",
+     "Viivi Vainikka",
+     "F",
+     "MoDo Hockey (SDHL)",
+     "Two-Year Standard Player Agreement",
+     "November 29, 2026"
+    ],
+    [
+     "Vancouver Goldeneyes",
+     "Ashley Messier",
+     "D",
+     "University of Minnesota Duluth (NCAA)",
+     "One-Year Standard Player Agreement",
+     "November 28, 2026"
+    ],
+    [
+     "Vancouver Goldeneyes",
+     "Olivia Knowles",
+     "D",
+     "New York Sirens",
+     "One-Year Standard Player Agreement",
+     "November 28, 2026"
+    ],
+    [
+     "Ottawa Charge",
+     "Tory Mariano",
+     "D",
+     "Northeastern University (NCAA)",
+     "One-Year Standard Player Agreement",
+     "November 28, 2026"
+    ],
+    [
+     "Ottawa Charge",
+     "Jordan Ray",
+     "F",
+     "Yale University (NCAA)",
+     "One-Year Standard Player Agreement",
+     "November 28, 2026"
+    ],
+    [
+     "Vegas Vanguards",
+     "Kyla Josifovic",
+     "F",
+     "University of Connecticut (NCAA)",
+     "One-Year Standard Player Agreement",
+     "November 27, 2026"
+    ],
+    [
+     "Minnesota Frost",
+     "Clara Yuhn",
+     "F",
+     "Boston University (NCAA)",
+     "One-Year Standard Player Agreement",
+     "November 27, 2026"
+    ],
+    [
+     "Minnesota Frost",
+     "Maddy Christian",
+     "F",
+     "Penn State University (NCAA)",
+     "Two-Year Standard Player Agreement",
+     "November 27, 2026"
+    ],
+    [
+     "Vegas Vanguards",
+     "Sydney Healey",
+     "F",
+     "Boston University (NCAA)",
+     "One-Year Standard Player Agreement",
+     "November 25, 2026"
+    ],
+    [
+     "San Jose Sea Lions",
+     "Reichen Kirchmair",
+     "F",
+     "Providence College (NCAA)",
+     "One-Year Standard Player Agreement",
+     "November 25, 2026"
+    ],
+    [
+     "Minnesota Frost",
+     "Sara Swiderski",
+     "D",
+     "Ohio State University (NCAA)",
+     "Three-Year Standard Player Agreement",
+     "November 25, 2026"
+    ],
+    [
+     "San Jose Sea Lions",
+     "Justine Reyes",
+     "F",
+     "MoDo Hockey (SDHL)",
+     "One-Year Standard Player Agreement",
+     "November 23, 2026"
+    ],
+    [
+     "Montréal Victoire",
+     "Petra Nieminen",
+     "F",
+     "Luleå HF (SDHL)",
+     "Two-Year Standard Player Agreement",
+     "November 20, 2026"
+    ],
+    [
+     "Toronto Sceptres",
+     "Clara Van Wieren",
+     "F",
+     "Toronto Sceptres",
+     "One-Year Standard Player Agreement",
+     "November 19, 2026"
+    ],
+    [
+     "San Jose Sea Lions",
+     "Sandra Abstreiter",
+     "G",
+     "Montréal Victoire",
+     "One-Year Standard Player Agreement",
+     "November 18, 2026"
+    ],
+    [
+     "Vegas Vanguards",
+     "Saskia Maurer",
+     "G",
+     "SC Bern (SWHL)",
+     "Two-Year Standard Player Agreement",
+     "November 17, 2026"
+    ],
+    [
+     "New York Sirens",
+     "Emma Peschel",
+     "D",
+     "The Ohio State University (NCAA)",
+     "Three-Year Standard Player Agreement",
+     "November 4, 2026"
+    ],
+    [
+     "Seattle Torrent",
+     "Sydney Morrow",
+     "D",
+     "University of Minnesota (NCAA)",
+     "Two-Year Standard Player Agreement",
+     "October 21, 2026"
+    ],
+    [
+     "Toronto Sceptres",
+     "Sara Hjalmarsson",
+     "F",
+     "Toronto Sceptres",
+     "Two-Year Standard Player Agreement",
+     "October 20, 2026"
+    ],
+    [
+     "Toronto Sceptres",
+     "Kirsten Simms",
+     "F",
+     "University of Wisconsin (NCAA)",
+     "Three-Year Standard Player Agreement",
+     "October 15, 2026"
+    ],
+    [
+     "New York Sirens",
+     "Maja Nylén Persson",
+     "D",
+     "New York Sirens",
+     "One-Year Standard Player Agreement Extension",
+     "October 13, 2026"
+    ],
+    [
+     "New York Sirens",
+     "Denisa Křížová",
+     "F",
+     "New York Sirens",
+     "One-Year Standard Player Agreement Extension",
+     "October 13, 2026"
+    ],
+    [
+     "PWHL Las Vegas",
+     "Kendall Butze",
+     "D",
+     "Penn State University (NCAA)",
+     "Two-Year Standard Player Agreement",
+     "October 6, 2026"
+    ],
+    [
+     "PWHL Las Vegas",
+     "Josefin Bouveng",
+     "F",
+     "University of Minnesota (NCAA)",
+     "Two-Year Standard Player Agreement",
+     "October 6, 2026"
+    ],
+    [
+     "PWHL Las Vegas",
+     "Issy Wunder",
+     "F",
+     "Princeton University (NCAA)",
+     "Two-Year Standard Player Agreement",
+     "October 6, 2026"
+    ],
+    [
+     "PWHL Hamilton",
+     "Jade Iginla",
+     "F",
+     "Brown University (NCAA)",
+     "One-Year Standard Player Agreement",
+     "October 6, 2026"
+    ],
+    [
+     "Montréal Victoire",
+     "Skylar Irving",
+     "F",
+     "Montréal Victoire",
+     "One-Year Standard Player Agreement",
+     "October 6, 2026"
+    ],
+    [
+     "Toronto Sceptres",
+     "Kiara Zanon",
+     "F",
+     "Toronto Sceptres",
+     "Two-Year Standard Player Agreement",
+     "October 6, 2026"
+    ],
+    [
+     "PWHL Hamilton",
+     "Nelli Laitinen",
+     "D",
+     "University of Minnesota (NCAA)",
+     "Three-Year Standard Player Agreement\n, opens in a new tab",
+     "October 5, 2026"
+    ],
+    [
+     "PWHL Las Vegas",
+     "Lacey Eden",
+     "F",
+     "University of Wisconsin (NCAA)",
+     "Two-Year Standard Player Agreement",
+     "October 5, 2026"
+    ],
+    [
+     "New York Sirens",
+     "Casey O'Brien",
+     "F",
+     "New York Sirens",
+     "Two-Year Standard Player Agreement",
+     "September 30, 2026"
+    ],
+    [
+     "Boston Fleet",
+     "Grace Dwyer",
+     "D",
+     "Cornell University (NCAA)",
+     "Three-Year Standard Player Agreement",
+     "September 30, 2026"
+    ],
+    [
+     "Vancouver Goldeneyes",
+     "Caroline \"KK\" Harvey",
+     "D",
+     "University of Wisconsin (NCAA)",
+     "Three-Year Standard Player Agreement",
+     "September 29, 2026"
+    ],
+    [
+     "Seattle Torrent",
+     "Abbey Murphy",
+     "F",
+     "University of Minnesota",
+     "Two-Year Standard Player Agreement",
+     "September 23, 2026"
+    ],
+    [
+     "PWHL San Jose",
+     "Mckenna Van Gelder",
+     "F",
+     "Cornell University (NCAA)",
+     "Two-Year Standard Player Agreement",
+     "September 23, 2026"
+    ],
+    [
+     "PWHL San Jose",
+     "Lily Shannon",
+     "F",
+     "Northeastern University (NCAA)",
+     "Two-Year Standard Player Agreement",
+     "September 23, 2026"
+    ],
+    [
+     "Ottawa Charge",
+     "Vivan Jungles",
+     "D",
+     "University of Wisconsin (NCAA)",
+     "One-Year Standard Player Agreement",
+     "September 23, 2026"
+    ],
+    [
+     "PWHL San Jose",
+     "Tia Chan",
+     "G",
+     "University of Connecticut (NCAA)",
+     "Three-Year Standard Player Agreement",
+     "September 22, 2026"
+    ],
+    [
+     "PWHL San Jose",
+     "Sloane Matthews",
+     "F",
+     "The Ohio State University (NCAA)",
+     "Three-Year Standard Player Agreement",
+     "September 22, 2026"
+    ],
+    [
+     "PWHL San Jose",
+     "Laila Edwards",
+     "D",
+     "University of Wisconsin (NCAA)",
+     "Three-Year Standard Player Agreement",
+     "September 14, 2026"
+    ],
+    [
+     "New York Sirens",
+     "Paetyn Levis",
+     "F",
+     "New York Sirens",
+     "One-Year Standard Player Agreement Extension",
+     "September 2, 2026"
+    ],
+    [
+     "Vancouver Goldeneyes",
+     "Katie DeSa",
+     "G",
+     "Penn State University (NCAA)",
+     "One-Year Standard Player Agreement",
+     "September 1, 2026"
+    ],
+    [
+     "Minnesota Frost",
+     "Kendall Coyne Schofield",
+     "F",
+     "Minnesota Frost",
+     "Two-Year Standard Player Agreement",
+     "August 31, 2026"
+    ],
+    [
+     "PWHL Detroit",
+     "Casey Borgiel",
+     "D",
+     "Colgate University (NCAA)",
+     "One-Year Standard Player Agreement",
+     "August 14, 2026"
+    ],
+    [
+     "PWHL Detroit",
+     "Andrea Brändli",
+     "G",
+     "Frölunda HC (SDHL)",
+     "Three-Year Standard Player Agreement",
+     "August 14, 2026"
+    ],
+    [
+     "Minnesota Frost",
+     "Daria Gredzen",
+     "G",
+     "Biryusa Krasnoyarsk (ZhHL)",
+     "One-Year Standard Player Agreement",
+     "August 3, 2026"
+    ],
+    [
+     "Boston Fleet",
+     "Leah Stecker",
+     "D",
+     "Penn State University (NCAA)",
+     "Three-Year Standard Player Agreement",
+     "August 3, 2026"
+    ],
+    [
+     "PWHL Detroit",
+     "Akane Shiga",
+     "F",
+     "Luleå HF (SDHL)",
+     "Two-Year Standard Player Agreement",
+     "July 27, 2026"
+    ],
+    [
+     "Montréal Victoire",
+     "Michelle Karvinen",
+     "F",
+     "Vancouver Goldeneyes",
+     "One-Year Standard Player Agreement",
+     "July 23, 2026"
+    ],
+    [
+     "New York Sirens",
+     "Makenna Webster",
+     "F",
+     "The Ohio State University (NCAA)",
+     "Three-Year Standard Player Agreement",
+     "July 23, 2026"
+    ],
+    [
+     "Boston Fleet",
+     "Abby Newhook",
+     "F",
+     "Boston Fleet",
+     "Two-Year Standard Player Agreement",
+     "July 15, 2026"
+    ],
+    [
+     "Vancouver Goldeneyes",
+     "Laura Fuoco",
+     "F",
+     "EV Zug (SWHL)",
+     "One-Year Standard Player Agreement",
+     "July 14, 2026"
+    ],
+    [
+     "Boston Fleet",
+     "Haley Winn",
+     "D",
+     "Boston Fleet",
+     "One-Year Standard Player Agreement Extension",
+     "July 14, 2026"
+    ],
+    [
+     "PWHL Las Vegas",
+     "Tessa Janecke",
+     "F",
+     "Penn State University (NCAA)",
+     "Two-Year Standard Player Agreement",
+     "July 14, 2026"
+    ],
+    [
+     "Ottawa Charge",
+     "Sarah Wozniewicz",
+     "F",
+     "Ottawa Charge",
+     "Three-Year Standard Player Agreement",
+     "July 10, 2026"
+    ],
+    [
+     "PWHL Hamilton",
+     "Anna Shokhina",
+     "F",
+     "Vancouver Goldeneyes",
+     "One-Year Standard Player Agreement",
+     "July 10, 2026"
+    ],
+    [
+     "Ottawa Charge",
+     "Fanuza Kadirova",
+     "F",
+     "Ottawa Charge",
+     "Two-Year Standard Player Agreement",
+     "July 8, 2026"
+    ],
+    [
+     "PWHL Las Vegas",
+     "Sydney Langseth",
+     "F",
+     "Seattle Torrent",
+     "Two-Year Standard Player Agreement",
+     "July 8, 2026"
+    ],
+    [
+     "PWHL San Jose",
+     "Brooke Bryant",
+     "F",
+     "Seattle Torrent",
+     "One-Year Standard Player Agreement",
+     "July 8, 2026"
+    ],
+    [
+     "Ottawa Charge",
+     "Rebecca Leslie",
+     "F",
+     "Ottawa Charge",
+     "One-Year Standard Player Agreement Extension",
+     "July 7, 2026"
+    ],
+    [
+     "Minnesota Frost",
+     "Marlène Boissonnault",
+     "G",
+     "Minnesota Frost",
+     "One-Year Standard Player Agreement",
+     "July 6, 2026"
+    ],
+    [
+     "Toronto Sceptres",
+     "Jess Kondas",
+     "D",
+     "Toronto Sceptres",
+     "One-Year Standard Player Agreement",
+     "July 6, 2026"
+    ],
+    [
+     "Toronto Sceptres",
+     "Grace Campbell",
+     "G",
+     "Boston College (NCAA)",
+     "One-Year Standard Player Agreement",
+     "July 6, 2026"
+    ],
+    [
+     "PWHL Hamilton",
+     "Anna Kjellbin",
+     "D",
+     "Toronto Sceptres",
+     "One-Year Standard Player Agreement",
+     "June 26, 2026"
+    ],
+    [
+     "PWHL Las Vegas",
+     "Darcie Lappan",
+     "F",
+     "Vancouver Goldeneyes",
+     "Two-Year Standard Player Agreement",
+     "June 25, 2026"
+    ],
+    [
+     "PWHL Las Vegas",
+     "Madison Bizal",
+     "D",
+     "Minnesota Frost",
+     "One-Year Standard Player Agreement",
+     "June 25, 2026"
+    ],
+    [
+     "Ottawa Charge",
+     "Vita Poniatovskaia",
+     "D",
+     "Ottawa Charge",
+     "One-Year Standard Player Agreement",
+     "June 25, 2026"
+    ],
+    [
+     "Ottawa Charge",
+     "Sanni Ahola",
+     "G",
+     "Ottawa Charge",
+     "One-Year Standard Player Agreement",
+     "June 25, 2026"
+    ],
+    [
+     "PWHL Detroit",
+     "Hilary Knight",
+     "F",
+     "PWHL Detroit",
+     "Two-Year Standard Player Agreement Extension",
+     "June 25, 2026"
+    ],
+    [
+     "Montréal Victoire",
+     "Megan Warrener",
+     "G",
+     "Montréal Victoire",
+     "One-Year Standard Player Agreement",
+     "June 23, 2026"
+    ],
+    [
+     "Montréal Victoire",
+     "Tamara Giaquinto",
+     "D",
+     "Montréal Victoire",
+     "One-Year Standard Player Agreement",
+     "June 23, 2026"
+    ],
+    [
+     "Seattle Torrent",
+     "Lyndie Lobdell",
+     "D",
+     "Seattle Torrent",
+     "One-Year Standard Player Agreement",
+     "June 23, 2026"
+    ],
+    [
+     "Seattle Torrent",
+     "Lily Delianedis",
+     "F",
+     "Seattle Torrent",
+     "One-Year Standard Player Agreement",
+     "June 23, 2026"
+    ],
+    [
+     "Seattle Torrent",
+     "Noemi Neubauerová",
+     "D",
+     "Boston Fleet",
+     "One-Year Standard Player Agreement",
+     "June 23, 2026"
+    ],
+    [
+     "Montréal Victoire",
+     "Emma Maltais",
+     "F",
+     "Toronto Sceptres",
+     "Two-Year Standard Player Agreement",
+     "June 23, 2026"
+    ],
+    [
+     "PWHL Detroit",
+     "Olivia Wallin",
+     "F",
+     "Ottawa Charge",
+     "One-Year Standard Player Agreement",
+     "June 22, 2026"
+    ],
+    [
+     "PWHL Detroit",
+     "Alice Philbert",
+     "G",
+     "EV Bozen Eagles (EWHL)",
+     "Two-Year Standard Player Agreement",
+     "June 22, 2026"
+    ],
+    [
+     "Seattle Torrent",
+     "Emma Nuutinen",
+     "F",
+     "Kiekko-Espoo (Liiga)",
+     "One-Year Standard Player Agreement",
+     "June 21, 2026"
+    ],
+    [
+     "PWHL Las Vegas",
+     "Natalie Snodgrass",
+     "F",
+     "Seattle Torrent",
+     "One-Year Standard Player Agreement",
+     "June 21, 2026"
+    ],
+    [
+     "PWHL San Jose",
+     "Kristin Della Rovere",
+     "F",
+     "Toronto Sceptres",
+     "One-Year Standard Player Agreement",
+     "June 21, 2026"
+    ],
+    [
+     "PWHL San Jose",
+     "Abbey Levy",
+     "G",
+     "Boston Fleet",
+     "One-Year Standard Player Agreement",
+     "June 21, 2026"
+    ],
+    [
+     "PWHL Detroit",
+     "Mia Biotti",
+     "D",
+     "Boston Fleet",
+     "One-Year Standard Player Agreement",
+     "June 21, 2026"
+    ],
+    [
+     "PWHL Detroit",
+     "Stephanie Markowski",
+     "D",
+     "Ottawa Charge",
+     "Two-Year Standard Player Agreement",
+     "June 21, 2026"
+    ],
+    [
+     "PWHL Detroit",
+     "Mellissa Channell-Watkins",
+     "D",
+     "Vancouver Goldeneyes",
+     "Two-Year Standard Player Agreement",
+     "June 21, 2026"
+    ],
+    [
+     "Vancouver Goldeneyes",
+     "Dominika Lásková",
+     "D",
+     "SDE HF (SDHL)",
+     "One-Year Standard Player Agreement",
+     "June 21, 2026"
+    ],
+    [
+     "New York Sirens",
+     "Elaine Chuli",
+     "G",
+     "Toronto Sceptres",
+     "Two-Year Standard Player Agreement",
+     "June 21, 2026"
+    ],
+    [
+     "PWHL Hamilton",
+     "Kayla Vespa",
+     "F",
+     "New York Sirens",
+     "Two-Year Standard Player Agreement",
+     "June 21, 2026"
+    ],
+    [
+     "PWHL Hamilton",
+     "Alexa Vasko",
+     "F",
+     "Ottawa Charge",
+     "Two-Year Standard Player Agreement",
+     "June 21, 2026"
+    ],
+    [
+     "Vancouver Goldeneyes",
+     "Katie Chan",
+     "F",
+     "Vancouver Goldeneyes",
+     "Two-Year Standard Player Agreement",
+     "June 21, 2026"
+    ],
+    [
+     "New York Sirens",
+     "Denisa Křížová",
+     "F",
+     "New York Sirens",
+     "One-Year Standard Player Agreement",
+     "June 20, 2026"
+    ],
+    [
+     "New York Sirens",
+     "Clair DeGeorge",
+     "F",
+     "New York Sirens",
+     "One-Year Standard Player Agreement",
+     "June 20, 2026"
+    ],
+    [
+     "New York Sirens",
+     "Lauren Bernard",
+     "D",
+     "New York Sirens",
+     "Two-Year Standard Player Agreement",
+     "June 20, 2026"
+    ],
+    [
+     "Boston Fleet",
+     "Taylor House",
+     "F",
+     "Ottawa Charge",
+     "One-Year Standard Player Agreement",
+     "June 20, 2026"
+    ],
+    [
+     "Boston Fleet",
+     "Amanda Boulier",
+     "D",
+     "Montréal Victoire",
+     "Two-Year Standard Player Agreement",
+     "June 20, 2026"
+    ],
+    [
+     "Minnesota Frost",
+     "Brooke Becker",
+     "D",
+     "Minnesota Frost",
+     "One-Year Standard Player Agreement",
+     "June 20, 2026"
+    ],
+    [
+     "Minnesota Frost",
+     "Peyton Anderson",
+     "F",
+     "Minnesota Frost",
+     "One-Year Standard Player Agreement",
+     "June 20, 2026"
+    ],
+    [
+     "Minnesota Frost",
+     "Élizabeth Giguère",
+     "F",
+     "Minnesota Frost",
+     "One-Year Standard Player Agreement",
+     "June 20, 2026"
+    ],
+    [
+     "Minnesota Frost",
+     "Sam Cogan",
+     "F",
+     "Minnesota Frost",
+     "Two-Year Standard Player Agreement",
+     "June 20, 2026"
+    ],
+    [
+     "Boston Fleet",
+     "Rylind MacKinnon",
+     "D",
+     "Boston Fleet",
+     "One-Year Standard Player Agreement",
+     "June 20, 2026"
+    ],
+    [
+     "Seattle Torrent",
+     "Gabrielle David",
+     "F",
+     "Seattle Torrent",
+     "Two-Year Standard Player Agreement",
+     "June 20, 2026"
+    ],
+    [
+     "Montréal Victoire",
+     "Jessie Eldridge",
+     "F",
+     "Boston Fleet",
+     "Two-Year Standard Player Agreement",
+     "June 20, 2026"
+    ],
+    [
+     "PWHL Las Vegas",
+     "Jada Habisch",
+     "F",
+     "Seattle Torrent",
+     "One-Year Standard Player Agreement",
+     "June 20, 2026"
+    ],
+    [
+     "Minnesota Frost",
+     "Klára Hymlárová",
+     "F",
+     "Minnesota Frost",
+     "One-Year Standard Player Agreement",
+     "June 20, 2026"
+    ],
+    [
+     "Minnesota Frost",
+     "Claire Butorac",
+     "F",
+     "Minnesota Frost",
+     "One-Year Standard Player Agreement",
+     "June 20, 2026"
+    ],
+    [
+     "Ottawa Charge",
+     "Dara Greig",
+     "F",
+     "Montréal Victoire",
+     "Two-Year Standard Player Agreement",
+     "June 20, 2026"
+    ],
+    [
+     "Toronto Sceptres",
+     "Jamie Lee Rattray",
+     "F",
+     "Boston Fleet",
+     "Two-Year Standard Player Agreement",
+     "June 20, 2026"
+    ],
+    [
+     "PWHL Hamilton",
+     "Peyton Hemp",
+     "F",
+     "PWHL Hamilton",
+     "One-Year Standard Player Agreement",
+     "June 20, 2026"
+    ],
+    [
+     "Montréal Victoire",
+     "Alexandra Labelle",
+     "F",
+     "Montréal Victoire",
+     "One-Year Standard Player Agreement",
+     "June 20, 2026"
+    ],
+    [
+     "Montréal Victoire",
+     "Jade Downie-Landry",
+     "F",
+     "Montréal Victoire",
+     "Two-Year Standard Player Agreement",
+     "June 20, 2026"
+    ],
+    [
+     "Boston Fleet",
+     "Laura Kluge",
+     "F",
+     "Boston Fleet",
+     "Two-Year Standard Player Agreement",
+     "June 20, 2026"
+    ],
+    [
+     "Boston Fleet",
+     "Loren Gabel",
+     "F",
+     "Boston Fleet",
+     "One-Year Standard Player Agreement",
+     "June 20, 2026"
+    ],
+    [
+     "Toronto Sceptres",
+     "Emma Woods",
+     "F",
+     "Toronto Sceptres",
+     "One-Year Standard Player Agreement",
+     "June 19, 2026"
+    ],
+    [
+     "Toronto Sceptres",
+     "Lauren Messier",
+     "F",
+     "Toronto Sceptres",
+     "One-Year Standard Player Agreement",
+     "June 19, 2026"
+    ],
+    [
+     "Toronto Sceptres",
+     "Allie Munroe",
+     "D",
+     "Toronto Sceptres",
+     "Two-Year Standard Player Agreement",
+     "June 19, 2026"
+    ],
+    [
+     "Ottawa Charge",
+     "Brooke McQuigge",
+     "F",
+     "Ottawa Charge",
+     "One-Year Standard Player Agreement",
+     "June 19, 2026"
+    ],
+    [
+     "Ottawa Charge",
+     "Brooke Hobson",
+     "D",
+     "Ottawa Charge",
+     "Two-Year Standard Player Agreement",
+     "June 19, 2026"
+    ],
+    [
+     "New York Sirens",
+     "Kaley Doyle",
+     "G",
+     "New York Sirens",
+     "One-Year Standard Player Agreement",
+     "June 19, 2026"
+    ],
+    [
+     "New York Sirens",
+     "Dayle Ross",
+     "D",
+     "New York Sirens",
+     "One-Year Standard Player Agreement",
+     "June 19, 2026"
+    ],
+    [
+     "New York Sirens",
+     "Callie Shanahan",
+     "G",
+     "New York Sirens",
+     "Two-Year Standard Player Agreement",
+     "June 19, 2026"
+    ],
+    [
+     "New York Sirens",
+     "Nicole Vallario",
+     "D",
+     "New York Sirens",
+     "Two-Year Standard Player Agreement",
+     "June 19, 2026"
+    ],
+    [
+     "New York Sirens",
+     "Anna Bargman",
+     "D",
+     "New York Sirens",
+     "Two-Year Standard Player Agreement",
+     "June 19, 2026"
+    ],
+    [
+     "Seattle Torrent",
+     "Carly \"CJ\" Jackson",
+     "G",
+     "Seattle Torrent",
+     "Two-Year Standard Player Agreement",
+     "June 19, 2026"
+    ],
+    [
+     "Montréal Victoire",
+     "Kaitlin Willoughby",
+     "F",
+     "Montréal Victoire",
+     "Two-Year Standard Player Agreement",
+     "June 19, 2026"
+    ],
+    [
+     "Montréal Victoire",
+     "Nadia Mattivi",
+     "D",
+     "Montréal Victoire",
+     "Three-Year Standard Player Agreement",
+     "June 19, 2026"
+    ],
+    [
+     "Boston Fleet",
+     "Amanda Thiele",
+     "G",
+     "Boston Fleet",
+     "One-Year Standard Player Agreement",
+     "June 19, 2026"
+    ],
+    [
+     "Boston Fleet",
+     "Olivia Mobley",
+     "F",
+     "Boston Fleet",
+     "One-Year Standard Player Agreement",
+     "June 19, 2026"
+    ],
+    [
+     "Toronto Sceptres",
+     "Claire Dalton",
+     "F",
+     "Toronto Sceptres",
+     "Two-Year Standard Player Agreement",
+     "June 19, 2026"
+    ],
+    [
+     "Vancouver Goldeneyes",
+     "Gabby Rosenthal",
+     "F",
+     "Vancouver Goldeneyes",
+     "One-Year Standard Player Agreement",
+     "June 19, 2026"
+    ],
+    [
+     "Vancouver Goldeneyes",
+     "Mannon McMahon",
+     "F",
+     "Vancouver Goldeneyes",
+     "Two-Year Standard Player Agreement",
+     "June 19, 2026"
+    ]
+   ],
+   "links": [
+    [
+     "/en/stats/player/298/11/emily-zumwinkle",
+     "/en/teams/san-jose-sea-lions/news/2026/december/29/sea-lions-sign-emily-zumwinkle-to-10-day-contract"
+    ],
+    [
+     "/en/stats/player/204/10/emmy-fecteau",
+     "/en/teams/ottawa-charge/news/2026/december/29/emmy-fecteau-signs-10-day-contract-with-the-charge"
+    ],
+    [
+     "/en/stats/player/213/6/anneke-rankila",
+     "/en/teams/ottawa-charge/news/2026/december/28/ottawa-charge-announce-a-series-of-roster-moves"
+    ],
+    [
+     "/en/teams/ottawa-charge/news/2026/december/28/ottawa-charge-announce-a-series-of-roster-moves"
+    ],
+    [
+     "/en/stats/player/429/11/jessymaude-drapeau",
+     "/en/teams/montreal-victoire/news/2026/december/15/montreal-victoire-sign-forward-jessymaude-drapeau"
+    ],
+    [
+     "/en/stats/player/213/4/anneke-rankila",
+     "/en/teams/san-jose-sea-lions/news/2026/december/14/sea-lions-sign-emmy-fecteau-and-anneke-rankila-to-10-day-contracts"
+    ],
+    [
+     "/en/stats/player/204/5/emmy-fecteau",
+     "/en/teams/san-jose-sea-lions/news/2026/december/14/sea-lions-sign-emmy-fecteau-and-anneke-rankila-to-10-day-contracts"
+    ],
+    [
+     "/en/stats/player/250/11/hannah-murphy",
+     "/en/teams/seattle-torrent/news/2026/december/11/torrent-extend-anna-wilgren-and-hannah-murphy-through-2027-28"
+    ],
+    [
+     "/en/stats/player/203/11/anna-wilgren",
+     "/en/teams/seattle-torrent/news/2026/december/11/torrent-extend-anna-wilgren-and-hannah-murphy-through-2027-28"
+    ],
+    [
+     "/en/stats/player/167/10/sidney-morin",
+     "/en/teams/minnesota-frost/news/2026/december/08/minnesota-frost-sign-veteran-sidney-morin-to-extension"
+    ],
+    [
+     "/en/teams/new-york-sirens/news/2026/december/08/new-york-sirens-sign-draft-pick-naomi-boucher"
+    ],
+    [
+     "/en/stats/player/97/11/liz-schepers",
+     "/en/teams/boston-fleet/news/2026/december/08/fleet-extend-liz-schepers-through-2028-29"
+    ],
+    [
+     "/en/teams/montreal-victoire/news/2026/december/08/victoire-place-kaitlin-willoughby-on-ltir-sign-gabrielle-de-serres-to-a-10-day-contract"
+    ],
+    [
+     "https://www.thepwhl.com/en/stats/player/267/10/ava-rinker",
+     "https://www.thepwhl.com/en/news/2026/december/04/san-jose-sea-lions-announce-inaugural-2026-27-roster"
+    ],
+    [
+     "https://www.thepwhl.com/en/stats/player/446/10/katina-duscio",
+     "https://www.thepwhl.com/en/news/2026/december/04/san-jose-sea-lions-announce-inaugural-2026-27-roster"
+    ],
+    [
+     "https://www.thepwhl.com/en/stats/player/445/10/stephanie-bourque",
+     "https://www.thepwhl.com/en/news/2026/december/04/san-jose-sea-lions-announce-inaugural-2026-27-roster"
+    ],
+    [
+     "https://www.thepwhl.com/en/stats/player/442/10/rhea-hicks",
+     "https://www.thepwhl.com/en/news/2026/december/04/san-jose-sea-lions-announce-inaugural-2026-27-roster"
+    ],
+    [
+     "https://www.thepwhl.com/fr/stats/player/121/10/lauren-bench",
+     "https://www.thepwhl.com/en/teams/vegas-vanguards/news/2026/december/04/vegas-vanguards-announce-inaugural-2026-27-roster"
+    ],
+    [
+     "https://www.thepwhl.com/fr/stats/player/273/10/maya-labad",
+     "https://www.thepwhl.com/en/teams/vegas-vanguards/news/2026/december/04/vegas-vanguards-announce-inaugural-2026-27-roster"
+    ],
+    [
+     "https://www.thepwhl.com/en/stats/player/401/10/maria-batalova",
+     "https://www.thepwhl.com/en/teams/montreal-victoire/news/2026/december/04/montreal-victoire-announce-2026-27-roster"
+    ],
+    [
+     "https://www.thepwhl.com/en/stats/player/108/10/samantha-isbell",
+     "https://www.thepwhl.com/en/teams/montreal-victoire/news/2026/december/04/montreal-victoire-announce-2026-27-roster"
+    ],
+    [
+     "https://www.thepwhl.com/en/stats/player/373/10/hailey-macleod",
+     "https://www.thepwhl.com/en/teams/montreal-victoire/news/2026/december/04/montreal-victoire-announce-2026-27-roster"
+    ],
+    [
+     "https://www.thepwhl.com/fr/stats/joueur/385/10/erica-rieder",
+     "https://www.thepwhl.com/en/teams/montreal-victoire/news/2026/december/04/montreal-victoire-announce-2026-27-roster"
+    ],
+    [
+     "https://www.thepwhl.com/en/stats/player/361/10/zoe-uens",
+     "https://www.thepwhl.com/en/teams/montreal-victoire/news/2026/december/04/montreal-victoire-announce-2026-27-roster"
+    ],
+    [
+     "https://www.thepwhl.com/en/stats/player/349/10/avi-adam",
+     "https://www.thepwhl.com/en/teams/montreal-victoire/news/2026/december/04/montreal-victoire-announce-2026-27-roster"
+    ],
+    [
+     "https://www.thepwhl.com/fr/stats/player/432/10/lotti-odnoga",
+     "https://www.thepwhl.com/en/teams/toronto-sceptres/news/2026/december/04/toronto-sceptres-announce-2026-27-roster"
+    ],
+    [
+     "https://www.thepwhl.com/fr/stats/player/431/10/michelle-lowenhielm",
+     "https://www.thepwhl.com/en/teams/toronto-sceptres/news/2026/december/04/toronto-sceptres-announce-2026-27-roster"
+    ],
+    [
+     "https://www.thepwhl.com/fr/stats/player/311/10/hanna-baskin",
+     "https://www.thepwhl.com/en/teams/toronto-sceptres/news/2026/december/04/toronto-sceptres-announce-2026-27-roster"
+    ],
+    [
+     "https://www.thepwhl.com/enfr/stats/player/369/10/jane-kuehl",
+     "https://www.thepwhl.com/en/teams/toronto-sceptres/news/2026/december/04/toronto-sceptres-announce-2026-27-roster"
+    ],
+    [
+     "https://www.thepwhl.com/en/stats/player/357/10/brooke-disher",
+     "https://www.thepwhl.com/en/teams/toronto-sceptres/news/2026/december/04/toronto-sceptres-announce-2026-27-roster"
+    ],
+    [
+     "https://www.thepwhl.com/en/stats/player/345/10/jamie-nelson",
+     "https://www.thepwhl.com/en/teams/toronto-sceptres/news/2026/december/04/toronto-sceptres-announce-2026-27-roster"
+    ],
+    [
+     "https://www.thepwhl.com/en/stats/player/422/10/hope-walinski",
+     "https://www.thepwhl.com/en/news/2026/december/04/minnesota-frost-announce-2026-27-roster"
+    ],
+    [
+     "https://www.thepwhl.com/en/stats/player/420/10/lilli-welcke",
+     "https://www.thepwhl.com/en/news/2026/december/04/minnesota-frost-announce-2026-27-roster"
+    ],
+    [
+     "https://www.thepwhl.com/fr/stats/player/326/10/lara-beecher",
+     "https://www.thepwhl.com/en/news/2026/december/04/minnesota-frost-announce-2026-27-roster"
+    ],
+    [
+     "https://www.thepwhl.com/fr/stats/player/370/10/tova-henderson",
+     "https://www.thepwhl.com/en/news/2026/december/04/minnesota-frost-announce-2026-27-roster"
+    ],
+    [
+     "https://www.thepwhl.com/en/stats/player/413/10/abby-hornung",
+     "https://www.thepwhl.com/en/teams/boston-fleet/news/2026/december/04/boston-fleet-announce-2026-27-roster"
+    ],
+    [
+     "https://www.thepwhl.com/fr/stats/player/405/10/vivian-hinch",
+     "https://www.thepwhl.com/en/teams/boston-fleet/news/2026/december/04/boston-fleet-announce-2026-27-roster"
+    ],
+    [
+     "https://www.thepwhl.com/en/stats/player/394/10/maeve-kelly",
+     "https://www.thepwhl.com/en/teams/boston-fleet/news/2026/december/04/boston-fleet-announce-2026-27-roster"
+    ],
+    [
+     "https://www.thepwhl.com/en/stats/player/383/10/jenna-goodwin",
+     "https://www.thepwhl.com/en/teams/boston-fleet/news/2026/december/04/boston-fleet-announce-2026-27-roster"
+    ],
+    [
+     "https://www.thepwhl.com/fr/stats/player/371/10/jaden-bogden",
+     "https://www.thepwhl.com/en/teams/boston-fleet/news/2026/december/04/boston-fleet-announce-2026-27-roster"
+    ],
+    [
+     "https://www.thepwhl.com/en/stats/player/81/10/sarah-bujold",
+     "https://www.thepwhl.com/en/teams/new-york-sirens/news/2026/december/04/new-york-sirens-announce-2026-27-roster"
+    ],
+    [
+     "https://www.thepwhl.com/en/stats/player/368/10/katelyn-roberts",
+     "https://www.thepwhl.com/en/teams/new-york-sirens/news/2026/december/04/new-york-sirens-announce-2026-27-roster"
+    ],
+    [
+     "https://www.thepwhl.com/en/stats/player/356/10/carina-diantonio",
+     "https://www.thepwhl.com/en/teams/new-york-sirens/news/2026/december/04/new-york-sirens-announce-2026-27-roster"
+    ],
+    [
+     "https://www.thepwhl.com/en/stats/player/450/10/elise-hugens",
+     "https://www.thepwhl.com/en/teams/hamilton-havoc/news/2026/december/04/hamilton-havoc-announce-inaugural-2026-27-roster"
+    ],
+    [
+     "https://www.thepwhl.com/en/stats/player/400/10/meredith-jensen",
+     "https://www.thepwhl.com/en/teams/hamilton-havoc/news/2026/december/04/hamilton-havoc-announce-inaugural-2026-27-roster"
+    ],
+    [
+     "https://www.thepwhl.com/en/stats/player/427/10/payten-evans",
+     "https://www.thepwhl.com/en/teams/hamilton-havoc/news/2026/december/04/hamilton-havoc-announce-inaugural-2026-27-roster"
+    ],
+    [
+     "https://www.thepwhl.com/en/stats/player/423/10/sara-stewart",
+     "https://www.thepwhl.com/en/teams/hamilton-havoc/news/2026/december/04/hamilton-havoc-announce-inaugural-2026-27-roster"
+    ],
+    [
+     "https://www.thepwhl.com/fr/stats/player/233/8/alexie-guay",
+     "https://www.thepwhl.com/en/teams/vancouver-goldeneyes/news/2026/december/03/vancouver-goldeneyes-sign-forward-thea-johansson-and-defender-alexie-guay"
+    ],
+    [
+     "https://www.thepwhl.com/fr/stats/joueur/342/10/thea-johansson",
+     "https://www.thepwhl.com/en/teams/vancouver-goldeneyes/news/2026/december/03/vancouver-goldeneyes-sign-forward-thea-johansson-and-defender-alexie-guay"
+    ],
+    [
+     "https://www.thepwhl.com/en/stats/player/269/",
+     "https://www.thepwhl.com/en/teams/detroit-clutch/news/2026/december/03/detroit-clutch-sign-adolfsson-catterall-jones-juodikis-o-brien-pasiechnyk-upson"
+    ],
+    [
+     "https://www.thepwhl.com/en/stats/player/359/10/mk-obrien",
+     "https://www.thepwhl.com/en/teams/detroit-clutch/news/2026/december/03/detroit-clutch-sign-adolfsson-catterall-jones-juodikis-o-brien-pasiechnyk-upson"
+    ],
+    [
+     "https://www.thepwhl.com/en/stats/player/279/7/kira-juodikis",
+     "https://www.thepwhl.com/en/teams/detroit-clutch/news/2026/december/03/detroit-clutch-sign-adolfsson-catterall-jones-juodikis-o-brien-pasiechnyk-upson"
+    ],
+    [
+     "https://www.thepwhl.com/en/stats/player/404/10/gabby-jones",
+     "https://www.thepwhl.com/en/teams/detroit-clutch/news/2026/december/03/detroit-clutch-sign-adolfsson-catterall-jones-juodikis-o-brien-pasiechnyk-upson"
+    ],
+    [
+     "https://www.thepwhl.com/en/stats/player/376/10/sena-catterall",
+     "https://www.thepwhl.com/en/teams/detroit-clutch/news/2026/december/03/detroit-clutch-sign-adolfsson-catterall-jones-juodikis-o-brien-pasiechnyk-upson"
+    ],
+    [
+     "https://www.thepwhl.com/en/stats/player/407/10/michelle-pasiechnyk",
+     "https://www.thepwhl.com/en/teams/detroit-clutch/news/2026/december/03/detroit-clutch-sign-adolfsson-catterall-jones-juodikis-o-brien-pasiechnyk-upson"
+    ],
+    [
+     "https://www.thepwhl.com/en/stats/player/215/10/jessica-adolfsson",
+     "https://www.thepwhl.com/en/teams/detroit-clutch/news/2026/december/03/detroit-clutch-sign-adolfsson-catterall-jones-juodikis-o-brien-pasiechnyk-upson"
+    ],
+    [
+     "/en/stats/player/46/8/olivia-zafuto",
+     "/en/news/2026/december/03/vegas-vanguards-sign-defender-olivia-zafuto"
+    ],
+    [
+     "/en/stats/player/244/10/emma-gentry",
+     "/en/teams/toronto-sceptres/news/2026/december/02/sceptres-extend-emma-gentry-through-2028-29-season"
+    ],
+    [
+     "https://www.thepwhl.com/en/stats/player/430/10/mathea-fischer",
+     "/en/teams/ottawa-charge/news/2026/december/02/ottawa-charge-sign-camp-invites-mashuga-and-wong-add-mathea-fischer"
+    ],
+    [
+     "/en/stats/player/409/10/annalise-wong",
+     "/en/teams/ottawa-charge/news/2026/december/02/ottawa-charge-sign-camp-invites-mashuga-and-wong-add-mathea-fischer"
+    ],
+    [
+     "/en/stats/player/266/10/madison-mashuga",
+     "/en/teams/ottawa-charge/news/2026/december/02/ottawa-charge-sign-camp-invites-mashuga-and-wong-add-mathea-fischer"
+    ],
+    [
+     "/en/stats/player/380/10/grace-wolfe",
+     "https://www.thepwhl.com/en/teams/new-york-sirens/news/2026/december/01/new-york-sirens-sign-draft-picks-holopainen-and-wolfe"
+    ],
+    [
+     "/en/stats/player/344/10/elisa-holopainen",
+     "https://www.thepwhl.com/en/teams/new-york-sirens/news/2026/december/01/new-york-sirens-sign-draft-picks-holopainen-and-wolfe"
+    ],
+    [
+     "/en/teams/vancouver-goldeneyes/news/2026/november/30/vancouver-goldeneyes-sign-2026-draft-pick-and-defender-jules-constantinople",
+     "/en/stats/player/350/10/jules-constantinople"
+    ],
+    [
+     "/en/stats/player/379/10/emma-sofie-nordstrom",
+     "/en/teams/hamilton-havoc/en/news/2026/november/30/hamilton-havoc-sign-draft-picks-biederman-woodworth-nordstrom-vaslet"
+    ],
+    [
+     "/en/stats/player/391/10/mya-vaslet",
+     "/en/teams/hamilton-havoc/en/news/2026/november/30/hamilton-havoc-sign-draft-picks-biederman-woodworth-nordstrom-vaslet"
+    ],
+    [
+     "/en/stats/player/367/10/megan-woodworth",
+     "/en/teams/hamilton-havoc/en/news/2026/november/30/hamilton-havoc-sign-draft-picks-biederman-woodworth-nordstrom-vaslet"
+    ],
+    [
+     "/en/stats/player/355/10/elyssa-biederman",
+     "/en/teams/hamilton-havoc/en/news/2026/november/30/hamilton-havoc-sign-draft-picks-biederman-woodworth-nordstrom-vaslet"
+    ],
+    [
+     "/en/stats/player/166/11/marlene-boissonnault",
+     "/en/teams/vancouver-goldeneyes/news/2026/november/30/vancouver-goldeneyes-aquire-goaltender-marl-ne-boissonnault"
+    ],
+    [
+     "/en/stats/player/421/10/maddie-posick",
+     "/en/teams/minnesota-frost/news/2026/november/29/minnesota-frost-sign-viivi-vainikka-and-maddie-posick"
+    ],
+    [
+     "/en/stats/player/346/10/viivi-vainikka",
+     "/en/teams/minnesota-frost/news/2026/november/29/minnesota-frost-sign-viivi-vainikka-and-maddie-posick"
+    ],
+    [
+     "https://www.thepwhl.com/en/stats/player/386/10/ashley-messier",
+     "https://www.thepwhl.com/en/teams/vancouver-goldeneyes/news/2026/november/28/vancouver-goldeneyes-sign-defenders-olivia-knowles-and-ashley-messier"
+    ],
+    [
+     "https://www.thepwhl.com/en/stats/player/131/5/olivia-knowles",
+     "https://www.thepwhl.com/en/teams/vancouver-goldeneyes/news/2026/november/28/vancouver-goldeneyes-sign-defenders-olivia-knowles-and-ashley-messier"
+    ],
+    [
+     "/en/stats/player/372/10/tory-mariano",
+     "https://www.thepwhl.com/en/teams/ottawa-charge/news/2026/november/28/ottawa-charge-sign-draft-picks-jordan-ray-and-tory-mariano"
+    ],
+    [
+     "/en/stats/player/348/10/jordan-ray",
+     "https://www.thepwhl.com/en/teams/ottawa-charge/news/2026/november/28/ottawa-charge-sign-draft-picks-jordan-ray-and-tory-mariano"
+    ],
+    [
+     "/en/stats/player/364/10/kyla-josifovic",
+     "https://www.thepwhl.com/en/teams/vegas-vanguards/news/2026/november/27/vegas-vanguards-sign-forward-kyla-josifovic"
+    ],
+    [
+     "/en/stats/player/415/10/clara-yuhn",
+     "/en/teams/minnesota-frost/news/2026/november/27/minnesota-frost-sign-rookie-forwards-maddy-christian-and-clara-yuhn"
+    ],
+    [
+     "/en/stats/player/358/10/maddy-christian",
+     "/en/teams/minnesota-frost/news/2026/november/27/minnesota-frost-sign-rookie-forwards-maddy-christian-and-clara-yuhn"
+    ],
+    [
+     "/en/stats/player/390/10/sydney-healey",
+     "/en/teams/vegas-vanguards/news/2026/november/25/vegas-vanguards-sign-sixth-round-pick-sydney-healey"
+    ],
+    [
+     "/en/stats/player/389/10/reichen-kirchmair",
+     "/en/teams/san-jose-sea-lions/news/2026/november/25/san-jose-sea-lions-sign-draft-pick-reichen-kirchmair"
+    ],
+    [
+     "/en/stats/player/335/10/sara-swiderski",
+     "/en/teams/minnesota-frost/news/2026/november/25/minnesota-frost-sign-first-round-pick-sara-swiderski-to-three-year-contract"
+    ],
+    [
+     "/en/stats/player/443/10/justine-reyes",
+     "/en/teams/san-jose-sea-lions/news/2026/november/23/san-jose-sea-lions-sign-california-native-justine-reyes"
+    ],
+    [
+     "/en/stats/player/338/10/petra-nieminen",
+     "/en/teams/montreal-victoire/news/2026/november/20/victoire-sign-forward-petra-nieminen-to-a-two-year-contract"
+    ],
+    [
+     "/en/stats/player/316/13/clara-van-wieren",
+     "/en/teams/toronto-sceptres/news/2026/november/19/sceptres-re-sign-clara-van-wieren-to-one-year-contract"
+    ],
+    [
+     "/en/stats/player/48/13/sandra-abstreiter",
+     "/en/teams/san-jose-sea-lions/news/2026/november/18/san-jose-sea-lions-place-corinne-schroeder-on-ltir-sign-sandra-abstreiter"
+    ],
+    [
+     "https://www.thepwhl.com/en/news/2026/november/17/vegas-vanguards-sign-fourth-round-pick-saskia-maurer"
+    ],
+    [
+     "/en/teams/new-york-sirens/news/2026/november/04/sirens-sign-first-round-pick-emma-peschel-to-three-year-contract"
+    ],
+    [
+     "/en/teams/seattle-torrent/news/2026/october/21/seattle-torrent-sign-second-round-draft-pick-sydney-morrow"
+    ],
+    [
+     "/en/stats/player/313/11/sara-hjalmarsson",
+     "/en/teams/toronto-sceptres/news/2026/october/20/sceptres-re-sign-sara-hjalmarsson-to-two-year-contract"
+    ],
+    [
+     "/en/teams/toronto-sceptres/news/2026/october/15/sceptres-sign-first-round-pick-kirsten-simms-to-three-year-contract"
+    ],
+    [
+     "/en/stats/player/229/8/maja-nylen-persson",
+     "/en/teams/new-york-sirens/news/2026/october/13/sirens-extend-k-ov-and-nyl-n-persson-contracts"
+    ],
+    [
+     "/en/stats/player/104/11/denisa-kiova",
+     "/en/teams/new-york-sirens/news/2026/october/13/sirens-extend-k-ov-and-nyl-n-persson-contracts"
+    ],
+    [
+     "/en/teams/las-vegas/news/2026/october/06/pwhl-las-vegas-sign-draft-picks-issy-wunder-josefin-bouveng-kendall-butze-through-2027-28"
+    ],
+    [
+     "/en/teams/las-vegas/news/2026/october/06/pwhl-las-vegas-sign-draft-picks-issy-wunder-josefin-bouveng-kendall-butze-through-2027-28"
+    ],
+    [
+     "/en/teams/las-vegas/news/2026/october/06/pwhl-las-vegas-sign-draft-picks-issy-wunder-josefin-bouveng-kendall-butze-through-2027-28"
+    ],
+    [
+     "/en/teams/hamilton/news/2026/october/06/pwhl-hamilton-sign-second-round-pick-jade-iginla"
+    ],
+    [
+     "/en/stats/player/272/8/skylar-irving",
+     "/en/teams/montreal-victoire/news/2026/october/06/montreal-victoire-re-sign-forward-skylar-irving"
+    ],
+    [
+     "/en/stats/player/317/8/kiara-zanon",
+     "/en/teams/toronto-sceptres/news/2026/october/06/sceptres-re-sign-kiara-zanon-to-two-year-contract"
+    ],
+    [],
+    [
+     "/en/teams/las-vegas/news/2026/october/05/pwhl-las-vegas-signs-fifth-overall-pick-lacey-eden"
+    ],
+    [
+     "/en/stats/player/280/13/casey-obrien",
+     "/en/teams/new-york-sirens/news/2026/september/29/sirens-re-sign-forward-casey-o-brien-to-two-year-contract"
+    ],
+    [
+     "/en/teams/boston-fleet/news/2026/september/30/fleet-sign-first-round-pick-grace-dwyer-through-2028-29"
+    ],
+    [
+     "/en/teams/vancouver-goldeneyes/news/2026/september/29/vancouver-goldeneyes-sign-first-overall-pick-caroline-harvey-to-three-year-contract"
+    ],
+    [
+     "/en/teams/seattle-torrent/news/2026/september/23/seattle-torrent-sign-second-overall-pick-abbey-murphy"
+    ],
+    [
+     "/en/teams/san-jose/news/2026/september/23/pwhl-san-jose-signs-draft-picks-lily-shannon-and-mckenna-van-gelder"
+    ],
+    [
+     "/en/teams/san-jose/news/2026/september/23/pwhl-san-jose-signs-draft-picks-lily-shannon-and-mckenna-van-gelder"
+    ],
+    [
+     "/en/teams/ottawa-charge/news/2026/september/23/charge-sign-first-round-pick-vivian-jungels"
+    ],
+    [
+     "/en/teams/san-jose/news/2026/september/22/pwhl-san-jose-signs-draft-picks-sloane-matthews-and-tia-chan"
+    ],
+    [
+     "/en/teams/san-jose/news/2026/september/22/pwhl-san-jose-signs-draft-picks-sloane-matthews-and-tia-chan"
+    ],
+    [
+     "/en/news/2026/september/14/pwhl-san-jose-signs-fourth-overall-pick-laila-edwards"
+    ],
+    [
+     "/en/stats/player/40/13/paetyn-levis",
+     "/en/teams/new-york-sirens/news/2026/september/02/sirens-forward-paetyn-levis-signs-contract-extension"
+    ],
+    [
+     "/en/teams/vancouver-goldeneyes/news/2026/september/01/vancouver-goldeneyes-sign-2026-draft-pick-and-goaltender-katie-desa"
+    ],
+    [
+     "/en/stats/player/20/13/kendall-coyne-schofield",
+     "/en/teams/minnesota-frost/news/2026/august/31/minnesota-frost-re-sign-captain-kendall-coyne-schofield"
+    ],
+    [
+     "/en/teams/detroit/news/2026/august/14/pwhl-detroit-signs-top-picks-andrea-brandli-and-casey-borgiel"
+    ],
+    [
+     "/en/teams/detroit/news/2026/august/14/pwhl-detroit-signs-top-picks-andrea-brandli-and-casey-borgiel"
+    ],
+    [
+     "/en/teams/minnesota-frost/news/2026/august/03/minnesota-frost-sign-fifth-round-draft-pick-daria-gredzen"
+    ],
+    [
+     "/en/teams/boston-fleet/news/2026/august/03/fleet-sign-third-round-pick-leah-stecker-through-2028-29"
+    ],
+    [
+     "/en/stats/player/141/10/akane-shiga",
+     "/en/teams/detroit/news/2026/july/27/pwhl-detroit-signs-japanese-olympian-akane-shiga"
+    ],
+    [
+     "/en/stats/player/252/10/michelle-karvinen",
+     "/en/teams/montreal-victoire/news/2026/july/23/MONTREAL-VICTOIRE-SIGN-FORWARD-MICHELLE-KARVINEN"
+    ],
+    [
+     "/en/teams/new-york-sirens/news/2026/july/22/new-york-sirens-sign-2025-pwhl-draft-pick-makenna-webster-to-three-year-contract"
+    ],
+    [
+     "/en/stats/player/259/10/abby-newhook",
+     "/en/teams/boston-fleet/news/2026/july/15/fleet-re-sign-forward-abby-newhook"
+    ],
+    [
+     "/en/teams/vancouver-goldeneyes/news/2026/july/14/vancouver-goldeneyes-sign-forward-laura-fuoco"
+    ],
+    [
+     "/en/stats/player/246/10/haley-winn",
+     "/en/teams/boston-fleet/news/2026/july/14/fleet-extend-rooke-of-the-year-haley-winn-through-2028-29"
+    ],
+    [
+     "/en/teams/las-vegas/news/2026/july/14/pwhl-las-vegas-signs-third-overall-pick-tessa-janecke"
+    ],
+    [
+     "/en/stats/player/241/10/sarah-wozniewicz",
+     "/en/teams/ottawa-charge/news/2026/july/10/charge-re-sign-sarah-wozniewicz-with-three-year-deal"
+    ],
+    [
+     "/en/stats/player/239/10/anna-shokhina",
+     "/en/teams/hamilton/news/2026/july/10/pwhl-hamilton-signs-forward-anna-shokhina"
+    ],
+    [
+     "/en/stats/player/240/10/fanuza-kadirova",
+     "/en/teams/ottawa-charge/news/2026/july/08/charge-re-sign-fanuza-kadirova-with-two-year-deal"
+    ],
+    [
+     "/en/stats/player/293/10/sydney-langseth",
+     "/en/teams/las-vegas/news/2026/july/08/pwhl-las-vegas-signs-sydney-langseth-to-two-year-contract"
+    ],
+    [
+     "/en/stats/player/91/10/brooke-bryant",
+     "/en/teams/san-jose/news/2026/july/08/pwhl-san-jose-signs-california-native-brooke-bryant"
+    ],
+    [
+     "/en/stats/player/72/10/rebecca-leslie",
+     "/en/teams/ottawa-charge/news/2026/july/07/rebecca-leslie-signs-extension-with-ottawa-charge-through-2027-28"
+    ],
+    [
+     "/en/stats/player/166/8/marlene-boissonnault",
+     "/en/teams/minnesota-frost/news/2026/july/06/minnesota-frost-re-sign-goaltender-marl-ne-boissonnault"
+    ],
+    [
+     "/en/stats/player/132/8/jessica-kondas",
+     "/en/teams/toronto-sceptres/news/2026/july/6/TORONTO-SCEPTRES-RE-SIGN-JESS-KONDAS-SIGN-GRACE-CAMPBELL#main-content"
+    ],
+    [
+     "/en/teams/toronto-sceptres/news/2026/july/6/TORONTO-SCEPTRES-RE-SIGN-JESS-KONDAS-SIGN-GRACE-CAMPBELL#main-content"
+    ],
+    [
+     "/en/stats/player/200/8/anna-kjellbin",
+     "/en/teams/hamilton/news/2026/june/26/pwhl-hamilton-signs-anna-kjellbin-to-one-year-contract"
+    ],
+    [
+     "/en/stats/player/306/8/darcie-lappan",
+     "/en/teams/las-vegas/news/2026/june/25/pwhl-las-vegas-signs-defender-madison-bizal-and-forward-darcie-lappan"
+    ],
+    [
+     "/en/stats/player/162/9/madison-bizal",
+     "/en/teams/las-vegas/news/2026/june/25/pwhl-las-vegas-signs-defender-madison-bizal-and-forward-darcie-lappan"
+    ],
+    [
+     "/en/stats/player/288/8/vita-poniatovskaia",
+     "/en/teams/ottawa-charge/news/2026/june/25/ottawa-charge-re-sign-ahola-poniatovskaia-to-one-year-deals"
+    ],
+    [
+     "/en/stats/player/238/8/sanni-ahola",
+     "/en/teams/ottawa-charge/news/2026/june/25/ottawa-charge-re-sign-ahola-poniatovskaia-to-one-year-deals"
+    ],
+    [
+     "/en/stats/player/13/8/hilary-knight",
+     "/en/teams/detroit/news/2026/june/25/hilary-knight-signs-extension-with-pwhl-detroit-through-2028-29"
+    ],
+    [
+     "https://www.thepwhl.com/en/stats/player/270/8/megan-warrener",
+     "https://www.thepwhl.com/en/teams/montreal-victoire/2026/june/23/MONTREAL-VICTOIRE-RE-SIGN-DEFENDER-TAMARA-GIAQUINTO-AND-GOALTENDER-MEGAN-WARRENER"
+    ],
+    [
+     "https://www.thepwhl.com/en/stats/player/271/",
+     "https://www.thepwhl.com/en/teams/montreal-victoire/2026/june/23/MONTREAL-VICTOIRE-RE-SIGN-DEFENDER-TAMARA-GIAQUINTO-AND-GOALTENDER-MEGAN-WARRENER"
+    ],
+    [
+     "https://www.thepwhl.com/en/stats/player/294/8/lyndie-lobdell",
+     "https://www.thepwhl.com/en/news/2026/june/23/seattle-torrent-re-sign-lily-delianedis-and-lyndie-lobdell"
+    ],
+    [
+     "https://www.thepwhl.com/en/stats/player/291",
+     "https://www.thepwhl.com/en/news/2026/june/23/seattle-torrent-re-sign-lily-delianedis-and-lyndie-lobdell"
+    ],
+    [
+     "https://www.thepwhl.com/en/stats/player/214/5/noemi-neubauerova",
+     "https://www.thepwhl.com/en/teams/seattle-torrent/news/2026/june/23/seattle-torrent-sign-czech-olympian-noemi-neubauerov-"
+    ],
+    [
+     "https://www.thepwhl.com/en/stats/player/73/3/emma-maltais",
+     "/en/teams/montreal-victoire/2026/june/23/MONTREAL-VICTOIRE-SIGN-FORWARD-EMMA-MALTAIS-TO-TWO-YEAR-CONTRACT"
+    ],
+    [
+     "/en/stats/player/296/9/olivia-wallin",
+     "/en/teams/detroit/news/2026/june/22/pwhl-detroit-signs-goaltender-alice-philbert-and-forward-olivia-wallin"
+    ],
+    [
+     "/en/teams/detroit/news/2026/june/22/pwhl-detroit-signs-goaltender-alice-philbert-and-forward-olivia-wallin"
+    ],
+    [
+     "https://www.thepwhl.com/en/teams/seattle-torrent/news/2026/june/21/seattle-torrent-sign-finnish-olympian-emma-nuutinen"
+    ],
+    [
+     "https://www.thepwhl.com/en/stats/player/142/1/natalie-snodgrass",
+     "https://www.thepwhl.com/en/teams/las-vegas/news/2026/june/21/pwhl-las-vegas-signs-natalie-snodgrass-to-one-year-contract"
+    ],
+    [
+     "/en/stats/player/54/8/kristin-della-rovere",
+     "/en/teams/san-jose/news/2026/june/21/pwhl-san-jose-sign-abbey-levy-kristin-della-rovere-to-one-year-contracts"
+    ],
+    [
+     "/en/stats/player/41/8/abbey-levy",
+     "/en/teams/san-jose/news/2026/june/21/pwhl-san-jose-sign-abbey-levy-kristin-della-rovere-to-one-year-contracts"
+    ],
+    [
+     "/en/stats/player/254/9/mia-biotti",
+     "/en/teams/detroit/news/2026/june/21/pwhl-detroit-signs-michigander-mellissa-channell-watkins-and-fellow-defenders-stephanie-markowski-and-mia-biotti"
+    ],
+    [
+     "/en/stats/player/219/8/stephanie-markowski",
+     "/en/teams/detroit/news/2026/june/21/pwhl-detroit-signs-michigander-mellissa-channell-watkins-and-fellow-defenders-stephanie-markowski-and-mia-biotti"
+    ],
+    [
+     "/en/stats/player/129/8/mellissa-channell-watkins",
+     "/en/teams/detroit/news/2026/june/21/pwhl-detroit-signs-michigander-mellissa-channell-watkins-and-fellow-defenders-stephanie-markowski-and-mia-biotti"
+    ],
+    [
+     "https://www.thepwhl.com/en/stats/player/82/2/dominika-laskova",
+     "/en/teams/vancouver-goldeneyes/news/2026/june/21/vancouver-goldeneyes-sign-olympian-dominika-l-skov-to-one-year-contract"
+    ],
+    [
+     "/en/stats/player/85/8/elaine-chuli",
+     "/en/teams/new-york-sirens/news/2026/june/21/new-york-sirens-sign-elaine-chuli-to-two-year-contract"
+    ],
+    [
+     "/en/stats/player/45/8/kayla-vespa",
+     "/en/teams/hamilton/news/2026/june/21/pwhl-hamilton-signs-golden-horseshoe-forwards-alexa-vasko-and-kayla-vespa-to-two-year-contracts"
+    ],
+    [
+     "/en/stats/player/101/9/alexa-vasko",
+     "/en/teams/hamilton/news/2026/june/21/pwhl-hamilton-signs-golden-horseshoe-forwards-alexa-vasko-and-kayla-vespa-to-two-year-contracts"
+    ],
+    [
+     "/en/stats/player/301/8/katie-chan",
+     "/en/teams/vancouver-goldeneyes/news/2026/june/21/vancouver-goldeneyes-re-sign-richmond-s-katie-chan-to-two-year-contract"
+    ],
+    [
+     "https://www.thepwhl.com/en/stats/player/104/denisa-krizova",
+     "https://www.thepwhl.com/en/teams/new-york-sirens/news/2026/june/20/new-york-sirens-return-veterans-bernard-degeorge-krizova"
+    ],
+    [
+     "https://www.thepwhl.com/en/stats/player/116/8/clair-degeorge",
+     "https://www.thepwhl.com/en/teams/new-york-sirens/news/2026/june/20/new-york-sirens-return-veterans-bernard-degeorge-krizova"
+    ],
+    [
+     "https://www.thepwhl.com/en/stats/player/207/8/lauren-bernard",
+     "https://www.thepwhl.com/en/teams/new-york-sirens/news/2026/june/20/new-york-sirens-return-veterans-bernard-degeorge-krizova"
+    ],
+    [
+     "https://www.thepwhl.com/en/stats/player/217/5/taylor-house",
+     "https://www.thepwhl.com/en/teams/boston-fleet/news/2026/june/20/fleet-sign-defender-amanda-boulier-and-forward-taylor-house"
+    ],
+    [
+     "https://www.thepwhl.com/en/stats/player/51/3/amanda-boulier",
+     "https://www.thepwhl.com/en/teams/boston-fleet/news/2026/june/20/fleet-sign-defender-amanda-boulier-and-forward-taylor-house"
+    ],
+    [
+     "https://www.thepwhl.com/en/stats/player/264/",
+     "https://www.thepwhl.com/en/teams/minnesota-frost/news/2026/june/20/minnesota-frost-re-sign-sam-cogan-lizabeth-gigu-re-peyton-anderson-and-brooke-becker"
+    ],
+    [
+     "https://www.thepwhl.com/en/stats/player/263/9/peyton-anderson",
+     "https://www.thepwhl.com/en/teams/minnesota-frost/news/2026/june/20/minnesota-frost-re-sign-sam-cogan-lizabeth-gigu-re-peyton-anderson-and-brooke-becker"
+    ],
+    [
+     "https://www.thepwhl.com/en/stats/player/37/8/elizabeth-giguere",
+     "https://www.thepwhl.com/en/teams/minnesota-frost/news/2026/june/20/minnesota-frost-re-sign-sam-cogan-lizabeth-gigu-re-peyton-anderson-and-brooke-becker"
+    ],
+    [
+     "https://www.thepwhl.com/en/stats/player/126/8/samantha-cogan",
+     "https://www.thepwhl.com/en/teams/minnesota-frost/news/2026/june/20/minnesota-frost-re-sign-sam-cogan-lizabeth-gigu-re-peyton-anderson-and-brooke-becker"
+    ],
+    [
+     "https://www.thepwhl.com/en/stats/player/232/9/rylind-mackinnon",
+     "https://www.thepwhl.com/en/teams/boston-fleet/news/2026/june/20/fleet-re-sign-defender-rylind-mackinnon"
+    ],
+    [
+     "https://www.thepwhl.com/en/stats/player/156/6/gabrielle-david",
+     "https://www.thepwhl.com/en/teams/seattle-torrent/news/2026/june/20/seattle-torrent-re-sign-gabrielle-david-to-two-year-contract"
+    ],
+    [
+     "https://www.thepwhl.com/en/stats/player/36/8/jessie-eldridge",
+     "https://www.thepwhl.com/en/teams/montreal-victoire/2026/june/20/MONTREAL-VICTOIRE-SIGN-FORWARD-JESSIE-ELDRIDGE-TO-TWO-YEAR-CONTRACT"
+    ],
+    [
+     "https://www.thepwhl.com/en/stats/player/292/8/jada-habisch",
+     "https://www.thepwhl.com/en/teams/las-vegas/news/2026/june/20/pwhl-las-vegas-signs-jada-habisch-to-one-year-contract"
+    ],
+    [
+     "/en/stats/player/190/9/klara-hymlarova",
+     "/en/teams/minnesota-frost/news/2026/june/20/minnesota-frost-re-sign-veteran-forwards-claire-butorac-and-klara-hymlarova"
+    ],
+    [
+     "/en/stats/player/102/9/claire-butorac",
+     "/en/teams/minnesota-frost/news/2026/june/20/minnesota-frost-re-sign-veteran-forwards-claire-butorac-and-klara-hymlarova"
+    ],
+    [
+     "/en/stats/player/199/9/dara-greig",
+     "/en/teams/ottawa-charge/news/2026/june/20/ottawa-charge-sign-forward-dara-greig-to-two-year-contract"
+    ],
+    [
+     "/en/stats/player/16/9/jamie-lee-rattray",
+     "/en/teams/toronto-sceptres/news/2026/june/20/toronto-sceptres-sign-jamie-lee-rattray-to-two-year-contract"
+    ],
+    [
+     "https://www.thepwhl.com/en/stats/player/286/9/peyton-hemp",
+     "https://www.thepwhl.com/en/teams/hamilton/news/2026/june/20/pwhl-hamilton-signs-peyton-hemp-to-one-year-contract"
+    ],
+    [
+     "https://www.thepwhl.com/en/stats/player/39/2/alexandra-labelle",
+     "https://www.thepwhl.com/en/teams/montreal-victoire/2026/june/20/lMONTREAL-VICTOIRE-RE-SIGN-FORWARDS-JADE-DOWNIE-LANDRY-AND-ALEXANDRA-LABELLE"
+    ],
+    [
+     "https://www.thepwhl.com/en/stats/player/35/8/jade-downie-landry",
+     "https://www.thepwhl.com/en/teams/montreal-victoire/2026/june/20/lMONTREAL-VICTOIRE-RE-SIGN-FORWARDS-JADE-DOWNIE-LANDRY-AND-ALEXANDRA-LABELLE"
+    ],
+    [
+     "https://www.thepwhl.com/en/stats/player/212/9/laura-kluge",
+     "https://www.thepwhl.com/en/teams/boston-fleet/news/2026/june/20/fleet-re-sign-forwards-loren-gabel-and-laura-kluge"
+    ],
+    [
+     "https://www.thepwhl.com/en/stats/player/8/5/loren-gabel",
+     "https://www.thepwhl.com/en/teams/boston-fleet/news/2026/june/20/fleet-re-sign-forwards-loren-gabel-and-laura-kluge"
+    ],
+    [
+     "/en/stats/player/86/8/emma-woods",
+     "/en/teams/toronto-sceptres/news/2026/june/19/toronto-sceptres-re-sign-munroe-messier-and-woods"
+    ],
+    [
+     "/en/stats/player/315/8/lauren-messier",
+     "/en/teams/toronto-sceptres/news/2026/june/19/toronto-sceptres-re-sign-munroe-messier-and-woods"
+    ],
+    [
+     "/en/stats/player/74/8/allie-munroe",
+     "/en/teams/toronto-sceptres/news/2026/june/19/toronto-sceptres-re-sign-munroe-messier-and-woods"
+    ],
+    [
+     "/en/stats/player/192/9/brooke-mcquigge",
+     "https://www.thepwhl.com/en/teams/ottawa-charge/news/2026/june/19/ottawa-charge-re-sign-pair-of-brookes-hobson-and-mcquigge"
+    ],
+    [
+     "/en/stats/player/38/9/brooke-hobson",
+     "https://www.thepwhl.com/en/teams/ottawa-charge/news/2026/june/19/ottawa-charge-re-sign-pair-of-brookes-hobson-and-mcquigge"
+    ],
+    [
+     "/en/stats/player/278/8/kaley-doyle",
+     "/en/teams/new-york-sirens/news/2026/june/19/new-york-sirens-retain-young-talent-with-five-rookie-re-signings"
+    ],
+    [
+     "/en/stats/player/251/8/dayle-ross",
+     "/en/teams/new-york-sirens/news/2026/june/19/new-york-sirens-retain-young-talent-with-five-rookie-re-signings"
+    ],
+    [
+     "/en/stats/player/282/8/callie-shanahan",
+     "/en/teams/new-york-sirens/news/2026/june/19/new-york-sirens-retain-young-talent-with-five-rookie-re-signings"
+    ],
+    [
+     "/en/stats/player/283/8/nicole-vallario",
+     "/en/teams/new-york-sirens/news/2026/june/19/new-york-sirens-retain-young-talent-with-five-rookie-re-signings"
+    ],
+    [
+     "/en/stats/player/277/8/anna-bargman",
+     "/en/teams/new-york-sirens/news/2026/june/19/new-york-sirens-retain-young-talent-with-five-rookie-re-signings"
+    ],
+    [
+     "/en/stats/player/134/8/carly-jackson",
+     "/en/teams/seattle-torrent/news/2026/june/19/seattle-torrent-re-sign-carly-cj-jackson-to-two-year-contract"
+    ],
+    [
+     "https://www.thepwhl.com/en/stats/player/128/9/kaitlin-willoughby",
+     "https://www.thepwhl.com/en/teams/montreal-victoire/2026/june/19/MONTREAL-VICTOIRE-RE-SIGN-DEFENDER-NADIA-MATTIVI-AND-FORWARD-KAITLIN-WILLOUGHBY"
+    ],
+    [
+     "https://www.thepwhl.com/en/stats/player/320/9/nadia-mattivi",
+     "https://www.thepwhl.com/en/teams/montreal-victoire/2026/june/19/MONTREAL-VICTOIRE-RE-SIGN-DEFENDER-NADIA-MATTIVI-AND-FORWARD-KAITLIN-WILLOUGHBY"
+    ],
+    [
+     "/en/stats/player/262/9/amanda-thiele",
+     "/en/teams/boston-fleet/news/2026/june/19/fleet-re-sign-olivia-mobley-and-amanda-thiele"
+    ],
+    [
+     "/en/stats/player/256/9/olivia-mobley",
+     "/en/teams/boston-fleet/news/2026/june/19/fleet-re-sign-olivia-mobley-and-amanda-thiele"
+    ],
+    [
+     "/en/stats/player/26/8/claire-dalton",
+     "/en/teams/toronto-sceptres/news/2026/june/19/toronto-sceptres-re-sign-claire-dalton-to-two-year-contract"
+    ],
+    [
+     "/en/stats/player/227/8/gabby-rosenthal",
+     "/en/teams/vancouver-goldeneyes/news/2026/june/19/vancouver-goldeneyes-re-sign-forwards-mannon-mcmahon-and-gabby-rosenthal#main-content"
+    ],
+    [
+     "/en/stats/player/220/8/mannon-mcmahon",
+     "/en/teams/vancouver-goldeneyes/news/2026/june/19/vancouver-goldeneyes-re-sign-forwards-mannon-mcmahon-and-gabby-rosenthal#main-content"
+    ]
+   ]
+  },
+  {
+   "section": "Trades",
+   "heading": "ALL PLAYER TRADES COMPLETED DURING THE 2026 OFFSEASON AND 2026-27 SEASON.",
+   "columns": [
+    "Team 1",
+    "Receives",
+    "Team 2",
+    "Receives",
+    "Date"
+   ],
+   "rows": [
+    [
+     "Ottawa Charge",
+     "Jenna Buglioni",
+     "Seattle Torrent",
+     "Rights to Draft Pick Neena Brick",
+     "June 19, 2026"
+    ],
+    [
+     "PWHL Las Vegas",
+     "Entry Draft Picks #13 and #49",
+     "Vancouver Goldeneyes",
+     "F Abby Boreen and Entry Draft Pick #17",
+     "June 17, 2026"
+    ],
+    [
+     "Boston Fleet",
+     "F Ella Huber and Entry Draft Pick #27",
+     "PWHL Detroit",
+     "Entry Draft Picks #22 and #34",
+     "June 16, 2026"
+    ],
+    [
+     "PWHL Detroit",
+     "F Hilary Knight",
+     "PWHL Las Vegas",
+     "2026 First Round Pick",
+     "June 16, 2026"
+    ]
+   ],
+   "links": [
+    [
+     "/en/news/2026/june/19/ottawa-charge-and-seattle-torrent-complete-trade"
+    ],
+    [
+     "/en/news/2026/june/17/pwhl-las-vegas-and-vancouver-goldeneyes-complete-trade"
+    ],
+    [
+     "/en/news/2026/june/16/boston-fleet-and-pwhl-detroit-complete-trade"
+    ],
+    [
+     "https://www.thepwhl.com/en/news/2026/june/16/pwhl-detroit-and-pwhl-las-vegas-complete-trade"
+    ]
+   ]
+  },
+  {
+   "section": "SIGNINGS | EXPANSION PHASES 1-5",
+   "heading": "SIGNINGS | EXPANSION PHASES 1-5",
+   "columns": [
+    "Team",
+    "Player",
+    "Position",
+    "Previous Team",
+    "Contract Type",
+    "Date"
+   ],
+   "rows": [
+    [
+     "Ottawa Charge",
+     "Kendra Woodland",
+     "G",
+     "Ottawa Charge",
+     "One-Year Standard Player Agreement",
+     "June 18, 2026"
+    ],
+    [
+     "Ottawa Charge",
+     "Kathryn Reilly",
+     "D",
+     "Ottawa Charge",
+     "One-Year Standard Player Agreement",
+     "June 18, 2026"
+    ],
+    [
+     "Ottawa Charge",
+     "Jocelyne Larocque",
+     "D",
+     "Ottawa Charge",
+     "One-Year Standard Player Agreement",
+     "June 18, 2026"
+    ],
+    [
+     "Ottawa Charge",
+     "Kateřina Mrázová",
+     "F",
+     "Ottawa Charge",
+     "Two-Year Standard Player Agreement",
+     "June 18, 2026"
+    ],
+    [
+     "Boston Fleet",
+     "Sophie Shirley",
+     "F",
+     "Boston Fleet",
+     "Two-Year Standard Player Agreement",
+     "June 18, 2026"
+    ],
+    [
+     "Boston Fleet",
+     "Jill Saulnier",
+     "F",
+     "Boston Fleet",
+     "Two-Year Standard Player Agreement",
+     "June 18, 2026"
+    ],
+    [
+     "Montréal Victoire",
+     "Abby Roque",
+     "F",
+     "Montréal Victoire",
+     "Two-Year Standard Player Agreement",
+     "June 17, 2026"
+    ],
+    [
+     "Seattle Torrent",
+     "Theresa Schafzahl",
+     "F",
+     "Seattle Torrent",
+     "Two-Year Standard Player Agreement",
+     "June 17, 2026"
+    ],
+    [
+     "Seattle Torrent",
+     "Emily Brown",
+     "D",
+     "Seattle Torrent",
+     "Two-Year Standard Player Agreement",
+     "June 17, 2026"
+    ],
+    [
+     "Seattle Torrent",
+     "Aneta Tejralová",
+     "D",
+     "Seattle Torrent",
+     "Two-Year Standard Player Agreement",
+     "June 17, 2026"
+    ],
+    [
+     "PWHL Hamilton",
+     "Peyton Hemp",
+     "F",
+     "Ottawa Charge",
+     "Rights for 2026-27 season via Expansion Roster Completion",
+     "June 15, 2026"
+    ],
+    [
+     "PWHL Las Vegas",
+     "Abby Boreen",
+     "F",
+     "Vancouver Goldeneyes",
+     "2026-27 contract via Expansion Roster Completion",
+     "June 15, 2026"
+    ],
+    [
+     "PWHL Detroit",
+     "Ella Huber",
+     "F",
+     "Boston Fleet",
+     "One-Year Standard Player Agreement",
+     "June 15, 2026"
+    ],
+    [
+     "PWHL Las Vegas",
+     "Katy Knoll",
+     "F",
+     "Minnesota Frost",
+     "Two-Year Standard Player Agreement",
+     "June 15, 2026"
+    ],
+    [
+     "PWHL San Jose",
+     "Daniela Pejšová",
+     "D",
+     "Boston Fleet",
+     "Two-Year Standard Player Agreement",
+     "June 14, 2026"
+    ],
+    [
+     "PWHL Detroit",
+     "Nina Jobst-Smith",
+     "D",
+     "Vancouver Goldeneyes",
+     "One-Year Standard Player Agreement",
+     "June 14, 2026"
+    ],
+    [
+     "PWHL Hamilton",
+     "Abby Hustler",
+     "F",
+     "Minnesota Frost",
+     "Two-Year Standard Player Agreement",
+     "June 14, 2026"
+    ],
+    [
+     "PWHL Hamilton",
+     "Allyson Simpson",
+     "D",
+     "New York Sirens",
+     "Two-Year Standard Player Agreement",
+     "June 14, 2026"
+    ],
+    [
+     "PWHL Hamilton",
+     "Riley Brengman",
+     "D",
+     "Boston Fleet",
+     "Two-Year Standard Player Agreement",
+     "June 14, 2026"
+    ],
+    [
+     "PWHL San Jose",
+     "Natálie Mlýnková",
+     "F",
+     "Montréal Victoire",
+     "One-Year Standard Player Agreement",
+     "June 14, 2026"
+    ],
+    [
+     "PWHL Detroit",
+     "Shiann Darkangelo",
+     "F",
+     "Montréal Victoire",
+     "Two-Year Standard Player Agreement",
+     "June 14, 2026"
+    ],
+    [
+     "PWHL Las Vegas",
+     "Maureen Murphy",
+     "F",
+     "Montréal Victoire",
+     "One-Year Standard Player Agreement",
+     "June 12, 2026"
+    ],
+    [
+     "PWHL San Jose",
+     "Mariah Keopple",
+     "D",
+     "Seattle Torrent",
+     "Two-Year Standard Player Agreement",
+     "June 12, 2026"
+    ],
+    [
+     "Minnesota Frost",
+     "Grace Zumwinkle",
+     "F",
+     "Minnesota Frost",
+     "Three-Year Standard Player Agreement",
+     "June 12, 2026"
+    ],
+    [
+     "Minnesota Frost",
+     "Lee Stecklein",
+     "D",
+     "Minnesota Frost",
+     "Two-Year Standard Player Agreement",
+     "June 12, 2026"
+    ],
+    [
+     "PWHL Detroit",
+     "Taylor Girard",
+     "F",
+     "New York Sirens",
+     "Two-Year Standard Player Agreement",
+     "June 11, 2026"
+    ],
+    [
+     "Toronto Sceptres",
+     "Kali Flanagan",
+     "D",
+     "Toronto Sceptres",
+     "Three-Year Standard Player Agreement",
+     "June 11, 2026"
+    ],
+    [
+     "PWHL San Jose",
+     "Maggie Connors",
+     "F",
+     "Toronto Sceptres",
+     "Two-Year Standard Player Agreement",
+     "June 11, 2026"
+    ],
+    [
+     "PWHL Hamilton",
+     "Zoe Boyd",
+     "D",
+     "Boston Fleet",
+     "Two-Year Standard Player Agreement",
+     "June 11, 2026"
+    ],
+    [
+     "Vancouver Goldeneyes",
+     "Jenn Gardiner",
+     "F",
+     "Vancouver Goldeneyes",
+     "Three-Year Standard Player Agreement",
+     "June 10, 2026"
+    ],
+    [
+     "Vancouver Goldeneyes",
+     "Izzy Daniel",
+     "F",
+     "Vancouver Goldeneyes",
+     "Two-Year Standard Player Agreement",
+     "June 10, 2026"
+    ],
+    [
+     "PWHL Las Vegas",
+     "Nicole Hensley",
+     "G",
+     "Minnesota Frost",
+     "Two-Year Standard Player Agreement",
+     "June 10, 2026"
+    ],
+    [
+     "PWHL Detroit",
+     "Sydney Bard",
+     "D",
+     "Vancouver Goldeneyes",
+     "Two-Year Standard Player Agreement",
+     "June 10, 2026"
+    ],
+    [
+     "Montréal Victoire",
+     "Maggie Flaherty",
+     "D",
+     "Montréal Victoire",
+     "Two-Year Standard Player Agreement",
+     "June 10, 2026"
+    ],
+    [
+     "PWHL San Jose",
+     "Hadley Hartmetz",
+     "D",
+     "Boston Fleet",
+     "Two-Year Standard Player Agreement",
+     "June 10, 2026"
+    ],
+    [
+     "Boston Fleet",
+     "Susanna Tapani",
+     "F",
+     "Boston Fleet",
+     "Two-Year Standard Player Agreement",
+     "June 10, 2026"
+    ],
+    [
+     "Seattle Torrent",
+     "Julia Gosling",
+     "F",
+     "Seattle Torrent",
+     "Two-Year Standard Player Agreement",
+     "June 10, 2026"
+    ],
+    [
+     "PWHL Las Vegas",
+     "Megan Carter",
+     "D",
+     "Seattle Torrent",
+     "Two-Year Standard Player Agreement",
+     "June 10, 2026"
+    ],
+    [
+     "PWHL Las Vegas",
+     "Hilary Knight",
+     "F",
+     "Seattle Torrent",
+     "One-Year Standard Player Agreement",
+     "June 9, 2026"
+    ],
+    [
+     "PWHL San Jose",
+     "Maddi Wheeler",
+     "F",
+     "New York Sirens",
+     "Two-Year Standard Player Agreement",
+     "June 8, 2026"
+    ],
+    [
+     "PWHL Las Vegas",
+     "Hayley Scamurra",
+     "F",
+     "Montréal Victoire",
+     "Three-Year Standard Player Agreement",
+     "June 8, 2026"
+    ],
+    [
+     "PWHL Las Vegas",
+     "Erin Ambrose",
+     "D",
+     "Montréal Victoire",
+     "Two-Year Standard Player Agreement",
+     "June 8, 2026"
+    ],
+    [
+     "PWHL Detroit",
+     "Jesse Compher",
+     "F",
+     "Toronto Sceptres",
+     "Three-Year Standard Player Agreement",
+     "June 8, 2026"
+    ],
+    [
+     "PWHL Hamilton",
+     "Emily Clark",
+     "F",
+     "Ottawa Charge",
+     "Two-Year Standard Player Agreement",
+     "June 7, 2026"
+    ],
+    [
+     "PWHL Las Vegas",
+     "Kendall Cooper",
+     "D",
+     "Minnesota Frost",
+     "Two-Year Standard Player Agreement",
+     "June 6, 2026"
+    ],
+    [
+     "PWHL Las Vegas",
+     "Mae Batherson",
+     "D",
+     "Minnesota Frost",
+     "Two-Year Standard Player Agreement",
+     "June 6, 2026"
+    ],
+    [
+     "PWHL San Jose",
+     "Kristin O'Neill",
+     "F",
+     "New York Sirens",
+     "Two-Year Standard Player Agreement",
+     "June 6, 2026"
+    ],
+    [
+     "PWHL San Jose",
+     "Anne Cherkowski",
+     "F",
+     "New York Sirens",
+     "Two-Year Standard Player Agreement",
+     "June 6, 2026"
+    ],
+    [
+     "PWHL Hamilton",
+     "Nicole Gosling",
+     "D",
+     "Montréal Victoire",
+     "Three-Year Standard Player Agreement",
+     "June 6, 2026"
+    ],
+    [
+     "PWHL Hamilton",
+     "Alina Müller",
+     "F",
+     "Boston Fleet",
+     "Three-Year Standard Player Agreement",
+     "June 6, 2026"
+    ],
+    [
+     "PWHL San Jose",
+     "Rory Guilday",
+     "D",
+     "Ottawa Charge",
+     "Two-Year Standard Player Agreement",
+     "June 5, 2026"
+    ],
+    [
+     "PWHL Detroit",
+     "Britta Curl-Salemme",
+     "F",
+     "Minnesota Frost",
+     "Three-Year Standard Player Agreement",
+     "June 5, 2026"
+    ],
+    [
+     "PWHL San Jose",
+     "Corinne Schroeder",
+     "G",
+     "Seattle Torrent",
+     "Two-Year Standard Player Agreement",
+     "June 5, 2026"
+    ],
+    [
+     "PWHL Detroit",
+     "Hannah Bilka",
+     "F",
+     "Seattle Torrent",
+     "Two-Year Standard Player Agreement",
+     "June 5, 2026"
+    ],
+    [
+     "PWHL Detroit",
+     "Cayla Barnes",
+     "D",
+     "Seattle Torrent",
+     "Three-Year Standard Player Agreement",
+     "June 5, 2026"
+    ],
+    [
+     "PWHL Detroit",
+     "Daryl Watts",
+     "F",
+     "Toronto Sceptres",
+     "Four-Year Standard Player Agreement",
+     "June 5, 2026"
+    ],
+    [
+     "PWHL Hamilton",
+     "Kayle Osborne",
+     "G",
+     "New York Sirens",
+     "Three-Year Standard Player Agreement",
+     "June 5, 2026"
+    ],
+    [
+     "PWHL Hamilton",
+     "Brianne Jenner",
+     "F",
+     "Ottawa Charge",
+     "Three-Year Standard Player Agreement",
+     "June 5, 2026"
+    ],
+    [
+     "Minnesota Frost",
+     "Taylor Heise",
+     "F",
+     "Minnesota Frost",
+     "Three-Year Standard Player Agreement",
+     "June 3, 2026"
+    ],
+    [
+     "Minnesota Frost",
+     "Kelly Pannek",
+     "F",
+     "Minnesota Frost",
+     "Three-Year Standard Player Agreement",
+     "June 3, 2026"
+    ],
+    [
+     "Toronto Sceptres",
+     "Raygan Kirk",
+     "G",
+     "Toronto Sceptres",
+     "Three-Year Standard Player Agreement",
+     "June 3, 2026"
+    ],
+    [
+     "Toronto Sceptres",
+     "Renata Fast",
+     "D",
+     "Toronto Sceptres",
+     "Three-Year Standard Player Agreement",
+     "June 3, 2026"
+    ],
+    [
+     "Vancouver Goldeneyes",
+     "Sarah Nurse",
+     "F",
+     "Vancouver Goldeneyes",
+     "Two-Year Standard Player Agreement",
+     "June 2, 2026"
+    ],
+    [
+     "Seattle Torrent",
+     "Alex Carpenter",
+     "F",
+     "Seattle Torrent",
+     "Three-Year Standard Player Agreement",
+     "June 2, 2026"
+    ]
+   ],
+   "links": [
+    [
+     "https://www.thepwhl.com/en/stats/player/290/9/kendra-woodland",
+     "https://www.thepwhl.com/en/teams/teams/ottawa-charge/news/2026/june/18/ottawa-charge-re-sign-mr-zov-for-two-years-larocque-reilly-woodland-for-2026-27"
+    ],
+    [
+     "https://www.thepwhl.com/en/stats/player/289/9/kathryn-reilly",
+     "https://www.thepwhl.com/en/teams/teams/ottawa-charge/news/2026/june/18/ottawa-charge-re-sign-mr-zov-for-two-years-larocque-reilly-woodland-for-2026-27"
+    ],
+    [
+     "https://www.thepwhl.com/en/stats/player/71/9/jocelyne-larocque",
+     "https://www.thepwhl.com/en/teams/teams/ottawa-charge/news/2026/june/18/ottawa-charge-re-sign-mr-zov-for-two-years-larocque-reilly-woodland-for-2026-27"
+    ],
+    [
+     "https://www.thepwhl.com/en/stats/player/88/9/kateina-mrazova",
+     "https://www.thepwhl.com/en/teams/teams/ottawa-charge/news/2026/june/18/ottawa-charge-re-sign-mr-zov-for-two-years-larocque-reilly-woodland-for-2026-27"
+    ],
+    [
+     "/en/stats/player/18/9/sophie-shirley",
+     "/en/teams/boston-fleet/news/2026/june/18/fleet-re-sign-forwards-saulnier-and-shirley-to-two-year-contracts"
+    ],
+    [
+     "/en/stats/player/149/9/jill-saulnier",
+     "/en/teams/boston-fleet/news/2026/june/18/fleet-re-sign-forwards-saulnier-and-shirley-to-two-year-contracts"
+    ],
+    [
+     "/en/stats/player/42/9/abby-roque",
+     "/en/news/2026/june/17/MONTREAL-VICTOIRE-RE-SIGN-FORWARD-ABBY-ROQUE"
+    ],
+    [
+     "https://www.thepwhl.com/fr/stats/joueur/17/4/theresa-schafzahl",
+     "/en/teams/seattle-torrent/news/2026/june/17/seattle-torrent-re-sign-aneta-tejralov-emily-brown-and-theresa-schafzahl-to-two-year-contracts"
+    ],
+    [
+     "https://www.thepwhl.com/fr/stats/player/2/7/emily-brown",
+     "/en/teams/seattle-torrent/news/2026/june/17/seattle-torrent-re-sign-aneta-tejralov-emily-brown-and-theresa-schafzahl-to-two-year-contracts"
+    ],
+    [
+     "https://www.thepwhl.com/fr/stats/player/62/2/aneta-tejralova",
+     "/en/teams/seattle-torrent/news/2026/june/17/seattle-torrent-re-sign-aneta-tejralov-emily-brown-and-theresa-schafzahl-to-two-year-contracts"
+    ],
+    [
+     "/en/stats/player/286/8/peyton-hemp",
+     "/en/teams/hamilton/news/2026/june/15/pwhl-hamilton-adds-peyton-hemp-in-expansion-roster-completion"
+    ],
+    [
+     "/en/stats/player/114/8/abby-boreen",
+     "/en/teams/las-vegas/news/2026/june/15/pwhl-las-vegas-adds-abby-boreen-in-expansion-roster-completion"
+    ],
+    [
+     "/en/stats/player/243/8/ella-huber",
+     "/en/teams/detroit/news/2026/june/15/pwhl-detroit-signs-ella-huber-to-one-year-contract"
+    ],
+    [
+     "/en/stats/player/191/8/katy-knoll",
+     "/en/teams/las-vegas/news/2026/june/15/pwhl-las-vegas-signs-katy-knoll-to-two-year-contract"
+    ],
+    [
+     "https://www.thepwhl.com/en/stats/player/185/9/daniela-pejova",
+     "https://www.thepwhl.com/en/teams/san-jose/news/2026/june/14/pwhl-san-jose-signs-daniela-pejsova-to-two-year-contract"
+    ],
+    [
+     "https://www.thepwhl.com/en/stats/player/305/8/nina-jobst-smith",
+     "https://www.thepwhl.com/en/teams/detroit/news/2026/june/14/pwhl-detroit-signs-nina-jobst-smith-to-one-year-contract"
+    ],
+    [
+     "/en/stats/player/247/8/abby-hustler",
+     "https://www.thepwhl.com/en/teams/hamilton/news/2026/june/14/pwhl-hamilton-signs-abby-hustler-to-two-year-contract"
+    ],
+    [
+     "/en/stats/player/230/8/allyson-simpson",
+     "/en/teams/hamilton/news/2026/june/14/pwhl-hamilton-bolsters-blue-line-by-signing-riley-brengman-and-allyson-simpson"
+    ],
+    [
+     "/en/stats/player/255/8/riley-brengman",
+     "/en/teams/hamilton/news/2026/june/14/pwhl-hamilton-bolsters-blue-line-by-signing-riley-brengman-and-allyson-simpson"
+    ],
+    [
+     "/en/stats/player/274/8/natalie-mlnkova",
+     "/en/teams/san-jose/news/2026/june/14/pwhl-san-jose-signs-natalie-mlynkova-to-one-year-contract"
+    ],
+    [
+     "/en/stats/player/4/8/shiann-darkangelo",
+     "/en/teams/detroit/news/2026/june/14/pwhl-detroit-signs-michigan-native-shiann-darkangelo"
+    ],
+    [
+     "/en/stats/player/98/8/maureen-murphy",
+     "/en/teams/las-vegas/news/2026/june/12/pwhl-las-vegas-signs-maureen-murphy-to-one-year-contract"
+    ],
+    [
+     "/en/stats/player/99/8/mariah-keopple",
+     "/en/teams/san-jose/news/2026/june/12/pwhl-san-jose-signs-mariah-keopple-to-two-year-contract"
+    ],
+    [
+     "/en/stats/player/25/8/grace-zumwinkle",
+     "/en/teams/minnesota-frost/news/2026/june/11/minnesota-frost-re-sign-and-protect-lee-stecklein-and-grace-zumwinkle-ahead-of-2026-27-season"
+    ],
+    [
+     "/en/stats/player/24/8/lee-stecklein",
+     "/en/teams/minnesota-frost/news/2026/june/11/minnesota-frost-re-sign-and-protect-lee-stecklein-and-grace-zumwinkle-ahead-of-2026-27-season"
+    ],
+    [
+     "/en/stats/player/9/8/taylor-girard",
+     "/en/teams/detroit/news/2026/june/11/pwhl-detroit-signs-michigan-native-taylor-girard"
+    ],
+    [
+     "/en/stats/player/68/8/kali-flanagan",
+     "/en/teams/toronto-sceptres/news/2026/june/11/toronto-sceptres-re-sign-and-protect-kali-flanagan-ahead-of-2026-27-season"
+    ],
+    [
+     "/en/stats/player/66/8/maggie-connors",
+     "/en/teams/san-jose/news/2026/june/11/pwhl-san-jose-signs-maggie-connors-to-two-year-contract"
+    ],
+    [
+     "/en/stats/player/52/9/zoe-boyd",
+     "/en/teams/hamilton/news/2026/june/11/pwhl-hamilton-signs-zoe-boyd-to-two-year-contract"
+    ],
+    [
+     "https://www.thepwhl.com/en/stats/player/198/5/jennifer-gardiner",
+     "https://www.thepwhl.com/en/teams/vancouver-goldeneyes/news/2026/june/10/vancouver-goldeneyes-re-sign-and-protect-jenn-gardiner-and-izzy-daniel-ahead-of-2026-27-season"
+    ],
+    [
+     "https://www.thepwhl.com/en/stats/player/209/5/izzy-daniel",
+     "https://www.thepwhl.com/en/teams/vancouver-goldeneyes/news/2026/june/10/vancouver-goldeneyes-re-sign-and-protect-jenn-gardiner-and-izzy-daniel-ahead-of-2026-27-season"
+    ],
+    [
+     "https://www.thepwhl.com/en/stats/player/22/4/nicole-hensley",
+     "https://www.thepwhl.com/en/teams/las-vegas/news/2026/june/10/pwhl-las-vegas-signs-nicole-hensley-to-two-year-contract"
+    ],
+    [
+     "https://www.thepwhl.com/en/stats/player/180/7/sydney-bard",
+     "https://www.thepwhl.com/en/teams/detroit/news/2026/june/10/pwhl-detroit-signs-sydney-bard-to-two-year-contract"
+    ],
+    [
+     "https://www.thepwhl.com/en/stats/player/79/6/maggie-flaherty",
+     "https://www.thepwhl.com/en/news/teams/montreal-victoire/2026/june/10/MONTREAL-VICTOIRE-SIGN-AND-PROTECT-DEFENDER-MAGGIE-FLAHERTY-AHEAD-OF-2026-27-SEASON"
+    ],
+    [
+     "/en/stats/player/182/9/hadley-hartmetz",
+     "/en/teams/san-jose/news/2026/june/10/pwhl-san-jose-signs-hadley-hartmetz-to-two-year-contract"
+    ],
+    [
+     "/en/stats/player/78/9/susanna-tapani",
+     "/en/teams/boston-fleet/news/2026/june/10/fleet-re-sign-and-protect-susanna-tapani-ahead-of-2026-27-season"
+    ],
+    [
+     "/en/stats/player/210/8/julia-gosling",
+     "/en/news/2026/june/10/seattle-torrent-re-sign-and-protect-julia-gosling-ahead-of-2026-27-season"
+    ],
+    [
+     "/en/stats/player/208/8/megan-carter",
+     "/en/teams/las-vegas/news/2026/june/10/pwhl-las-vegas-signs-megan-carter-to-two-year-contract"
+    ],
+    [
+     "/en/stats/player/13/8/hilary-knight",
+     "/en/teams/las-vegas/2026/june/09/hilary-knight-added-by-pwhl-las-vegas-with-expansion-foundational-offer"
+    ],
+    [
+     "/en/stats/player/285/8/maddi-wheeler",
+     "/en/teams/san-jose/2026/june/08/pwhl-san-jose-signs-maddi-wheeler-to-two-year-contract"
+    ],
+    [
+     "/en/stats/player/61/9/hayley-scamurra",
+     "/en/teams/las-vegas/news/2026/june/08/pwhl-las-vegas-adds-walter-cup-champions-erin-ambrose-and-hayley-scamurra"
+    ],
+    [
+     "/en/stats/player/83/9/erin-ambrose",
+     "/en/teams/las-vegas/news/2026/june/08/pwhl-las-vegas-adds-walter-cup-champions-erin-ambrose-and-hayley-scamurra"
+    ],
+    [
+     "/en/stats/player/65/8/jesse-compher",
+     "/en/teams/detroit/2026/june/08/pwhl-detroit-signs-jesse-compher-to-three-year-contract"
+    ],
+    [
+     "/en/stats/player/53/9/emily-clark",
+     "/en/teams/hamilton/2026/june/07/pwhl-hamilton-signs-emily-clark-to-two-year-contract"
+    ],
+    [
+     "/en/stats/player/236/9/kendall-cooper",
+     "/en/teams/las-vegas/news/2026/june/06/pwhl-las-vegas-builds-blue-line-with-mae-batherson-and-kendall-cooper-as-historic-first-signings"
+    ],
+    [
+     "/en/stats/player/188/9/mae-batherson",
+     "/en/teams/las-vegas/news/2026/june/06/pwhl-las-vegas-builds-blue-line-with-mae-batherson-and-kendall-cooper-as-historic-first-signings"
+    ],
+    [
+     "/en/stats/player/30/8/kristin-oneill",
+     "/en/teams/san-jose/news/2026/june/06/kristin-o-neill-joins-pwhl-san-jose-with-expansion-foundational-offer"
+    ],
+    [
+     "/en/stats/player/249/8/anne-cherkowski",
+     "/en/teams/san-jose/news/2026/june/06/pwhl-san-jose-signs-anne-cherkowski-to-two-year-contract"
+    ],
+    [
+     "/en/stats/player/253/9/nicole-gosling",
+     "/en/teams/hamilton/news/2026/june/06/pwhl-hamilton-signs-nicole-gosling-to-three-year-contract"
+    ],
+    [
+     "/en/stats/player/15/9/alina-muller",
+     "/en/teams/hamilton/news/2026/june/06/pwhl-hamilton-signs-alina-muller-to-three-year-contract"
+    ],
+    [
+     "/en/stats/player/242/9/rory-guilday",
+     "/en/teams/san-jose/news/2026/june/05/pwhl-san-jose-signs-rory-guilday-to-two-year-contract"
+    ],
+    [
+     "/en/stats/player/189/9/britta-curl-salemme",
+     "/en/teams/detroit/2026/june/05/pwhl-detroit-signs-britta-curl-salemme-to-three-year-contract"
+    ],
+    [
+     "/en/stats/player/155/8/corinne-schroeder",
+     "/en/teams/san-jose/news/2026/june/05/pwhl-san-jose-adds-corinne-schroeder-as-historic-first-signing"
+    ],
+    [
+     "/en/stats/player/181/8/hannah-bilka",
+     "/en/teams/detroit/news/2026/june/05/pwhl-detroit-signs-cayla-barnes-and-hannah-bilka"
+    ],
+    [
+     "/en/stats/player/196/8/cayla-barnes",
+     "/en/teams/detroit/news/2026/june/05/pwhl-detroit-signs-cayla-barnes-and-hannah-bilka"
+    ],
+    [
+     "/en/stats/player/63/8/daryl-watts",
+     "/en/teams/detroit/news/2026/june/05/daryl-watts-becomes-first-member-of-pwhl-detroit-with-expansion-foundational-offer"
+    ],
+    [
+     "/en/stats/player/228/8/kayle-osborne",
+     "/en/teams/hamilton/news/2026/june/05/pwhl-hamilton-signs-kayle-osborne-to-three-year-contract"
+    ],
+    [
+     "/en/stats/player/58/9/brianne-jenner",
+     "/en/news/2026/june/05/pwhl-hamilton-adds-brianne-jenner-in-historic-first-signing"
+    ],
+    [
+     "/en/stats/player/21/9/taylor-heise",
+     "/en/teams/minnesota-frost/news/2026/june/03/minnesota-frost-re-sign-and-protect-taylor-heise-ahead-of-2026-27-season"
+    ],
+    [
+     "/en/stats/player/23/9/kelly-pannek",
+     "/en/teams/minnesota-frost/news/2026/june/03/minnesota-frost-re-sign-and-protect-kelly-pannek-ahead-of-2026-27-season"
+    ],
+    [
+     "/en/stats/player/211/8/raygan-kirk",
+     "/en/teams/toronto-sceptres/news/2026/june/03/toronto-sceptres-re-sign-and-protect-raygan-kirk-ahead-of-2026-27-season"
+    ],
+    [
+     "/en/stats/player/67/8/renata-fast",
+     "/en/teams/toronto-sceptres/news/2026/june/03/toronto-sceptres-re-sign-and-protect-renata-fast-ahead-of-2026-27-season"
+    ],
+    [
+     "/en/stats/player/75/8/sarah-nurse",
+     "/en/teams/vancouver-goldeneyes/news/2026/june/02/vancouver-goldeneyes-re-sign-and-protect-sarah-nurse-ahead-of-2026-27-season"
+    ],
+    [
+     "/en/stats/player/34/8/alex-carpenter",
+     "/en/teams/seattle-torrent/news/2026/june/02/seattle-torrent-sign-and-protect-alex-carpenter-ahead-of-2026-27-season"
+    ]
+   ]
+  }
+ ]
+}

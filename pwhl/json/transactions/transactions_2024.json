@@ -1,0 +1,530 @@
+{
+ "season": 2024,
+ "url": "https://www.thepwhl.com/en/transactions-2023-24",
+ "tables": [
+  {
+   "section": "Signings",
+   "heading": "ALL PLAYER SIGNINGS COMPLETED DURING THE 2024 SEASON.",
+   "columns": [
+    "Team",
+    "Player",
+    "Position",
+    "Contract Type",
+    "Date"
+   ],
+   "rows": [
+    [
+     "PWHL Toronto",
+     "Jess Jones",
+     "F",
+     "Playoff Standard Player Agreement",
+     "May 15, 2024"
+    ],
+    [
+     "PWHL Boston",
+     "Cami Kronish",
+     "G",
+     "Reserve Contract",
+     "May 14, 2024"
+    ],
+    [
+     "PWHL Montréal",
+     "Mélodie Daoust",
+     "F",
+     "Playoff Standard Player Agreement",
+     "May 9, 2024"
+    ],
+    [
+     "PWHL Minnesota",
+     "Amanda Leveille",
+     "G",
+     "Reserve Contract",
+     "May 8, 2024"
+    ],
+    [
+     "PWHL Minnesota",
+     "Abby Boreen",
+     "F",
+     "Playoff Standard Player Agreement",
+     "May 8, 2024"
+    ],
+    [
+     "PWHL Boston",
+     "Kelly Babstock",
+     "F",
+     "One-Year Standard Player Agreement",
+     "April 30, 2024"
+    ],
+    [
+     "PWHL Montréal",
+     "Mélodie Daoust",
+     "F",
+     "10-Day Contract",
+     "April 24, 2024"
+    ],
+    [
+     "PWHL New York",
+     "Carley Olivier",
+     "D",
+     "10-Day Contract",
+     "April 20, 2024"
+    ],
+    [
+     "PWHL Boston",
+     "Kelly Babstock",
+     "F",
+     "10-Day Contract",
+     "April 20, 2024"
+    ],
+    [
+     "PWHL Boston",
+     "Nicole Kosta",
+     "F",
+     "One-Year Standard Player Agreement",
+     "April 20, 2024"
+    ],
+    [
+     "PWHL New York",
+     "Alexa Gruschow",
+     "F",
+     "10-Day Contract",
+     "April 20, 2024"
+    ],
+    [
+     "PWHL Ottawa",
+     "Malia Schneider",
+     "F",
+     "One-Year Standard Player Agreement",
+     "April 1, 2024"
+    ],
+    [
+     "PWHL Ottawa",
+     "Lauren MacInnis",
+     "D",
+     "10-Day Contract",
+     "March 22, 2024"
+    ],
+    [
+     "PWHL Ottawa",
+     "Audrey-Anne Veillette",
+     "F",
+     "Reserve Contract",
+     "March 19, 2024"
+    ],
+    [
+     "PWHL Ottawa",
+     "Malia Schneider",
+     "F",
+     "Reserve Contract",
+     "March 19, 2024"
+    ],
+    [
+     "PWHL Montréal",
+     "Brooke Stacey",
+     "F",
+     "Reserve Contract",
+     "March 19, 2024"
+    ],
+    [
+     "PWHL Montréal",
+     "Liliane Perreault",
+     "F",
+     "Reserve Contract",
+     "March 19, 2024"
+    ],
+    [
+     "PWHL Boston",
+     "Nicole Kosta",
+     "F",
+     "10-Day Contract",
+     "March 19, 2024"
+    ],
+    [
+     "PWHL Boston",
+     "Caitrin Lonergan",
+     "F",
+     "Reserve Contract",
+     "March 19, 2024"
+    ],
+    [
+     "PWHL Boston",
+     "Kelly Babstock",
+     "F",
+     "Reserve Contract",
+     "March 19, 2024"
+    ],
+    [
+     "PWHL Montréal",
+     "Mikyla Grant-Mentis",
+     "F",
+     "One-Year Standard Player Agreement",
+     "March 17, 2024"
+    ],
+    [
+     "PWHL Montréal",
+     "Mikyla Grant-Mentis",
+     "F",
+     "10-Day Contract",
+     "March 16, 2024"
+    ],
+    [
+     "PWHL Montréal",
+     "Mikyla Grant-Mentis",
+     "F",
+     "Reserve Contract",
+     "March 10, 2024"
+    ],
+    [
+     "PWHL Ottawa",
+     "Samantha Isbell",
+     "F",
+     "One-Year Standard Player Agreement",
+     "March 10, 2024"
+    ],
+    [
+     "PWHL Ottawa",
+     "Sammy Davis",
+     "F",
+     "One-Year Standard Player Agreement",
+     "March 5, 2024"
+    ],
+    [
+     "PWHL Minnesota",
+     "Lauren Bench",
+     "G",
+     "Reserve Contract",
+     "March 3, 2024"
+    ],
+    [
+     "PWHL Montréal",
+     "Mélodie Daoust",
+     "F",
+     "10-Day Contract",
+     "March 2, 2024"
+    ],
+    [
+     "PWHL Montréal",
+     "Alexandra Poznikoff",
+     "F",
+     "One-Year Standard Player Agreement",
+     "March 2, 2024"
+    ],
+    [
+     "PWHL Minnesota",
+     "Abby Boreen",
+     "F",
+     "10-Day Contract",
+     "February 25, 2024"
+    ],
+    [
+     "PWHL Ottawa",
+     "Rosalie Demers",
+     "F",
+     "One-Year Standard Player Agreement",
+     "February 18, 2024"
+    ],
+    [
+     "PWHL Montréal",
+     "Catherine Dubois",
+     "F",
+     "One-Year Standard Player Agreement",
+     "February 18, 2024"
+    ],
+    [
+     "PWHL Boston",
+     "Samantha Isbell",
+     "F",
+     "10-Day Contract",
+     "February 16, 2024"
+    ],
+    [
+     "PWHL New York",
+     "Alexa Gruschow",
+     "F",
+     "Reserve Contract",
+     "February 16, 2024"
+    ],
+    [
+     "PWHL Boston",
+     "Nicole Kosta",
+     "F",
+     "Reserve Contract",
+     "February 14, 2024"
+    ],
+    [
+     "PWHL Minnesota",
+     "Lauren Bench",
+     "G",
+     "One-Year Standard Player Agreement",
+     "February 14, 2024"
+    ],
+    [
+     "PWHL Toronto",
+     "Jess Jones",
+     "F",
+     "Reserve Contract",
+     "February 1, 2024"
+    ],
+    [
+     "PWHL Toronto",
+     "Victoria Bach",
+     "F",
+     "Two-Year Standard Player Agreement",
+     "February 1, 2024"
+    ],
+    [
+     "PWHL Ottawa",
+     "Emma Buckles",
+     "D",
+     "One-Year Standard Player Agreement",
+     "January 31, 2024"
+    ],
+    [
+     "PWHL Montréal",
+     "Catherine Dubois",
+     "F",
+     "10-Day Contract",
+     "January 27, 2024"
+    ],
+    [
+     "PWHL Minnesota",
+     "Abby Boreen",
+     "F",
+     "10-Day Contract",
+     "January 24, 2024"
+    ],
+    [
+     "PWHL New York",
+     "Alexa Gruschow",
+     "F",
+     "One-Year Standard Player Agreement",
+     "January 14, 2024"
+    ],
+    [
+     "PWHL Montréal",
+     "Catherine Dubois",
+     "F",
+     "10-Day Contract",
+     "January 10, 2024"
+    ],
+    [
+     "PWHl Ottawa",
+     "Samantha Ridgewell",
+     "G",
+     "Reserve Contract",
+     "December 31, 2023"
+    ],
+    [
+     "PWHL Ottawa",
+     "Lauren MacInnis",
+     "D",
+     "Reserve Contract",
+     "December 31, 2023"
+    ]
+   ],
+   "links": [
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    []
+   ]
+  },
+  {
+   "section": "Trades",
+   "heading": "ALL PLAYER TRADES COMPLETED DURING THE 2024 SEASON.",
+   "columns": [
+    "Team 1",
+    "Receives",
+    "Team 2",
+    "Receives",
+    "Date"
+   ],
+   "rows": [
+    [
+     "PWHL Boston",
+     "Lexie Adzija, Caitrin Lonergan (Signing Rights)",
+     "PWHL Ottawa",
+     "Shiann Darkangelo",
+     "March 18, 2024"
+    ],
+    [
+     "PWHL Montréal",
+     "Amanda Boulier",
+     "PWHL Ottawa",
+     "Tereza Vanišová",
+     "March 18, 2024"
+    ],
+    [
+     "PWHL Boston",
+     "Susanna Tapani",
+     "PWHL Minnesota",
+     "Sophie Jaques",
+     "February 11, 2024"
+    ]
+   ],
+   "links": [
+    [
+     "/en/news/2024/march/17/professional-womens-hockey-league-pwhl-announces-trade-between-boston-and-ottawa"
+    ],
+    [
+     "/en/news/2024/march/17/professional-womens-hockey-league-pwhl-announces-trade-between-ottawa-and-montral"
+    ],
+    [
+     "/en/news/2024/february/10/professional-womens-hockey-league-pwhl-announces-trade-between-boston-and-minnesota"
+    ]
+   ]
+  },
+  {
+   "section": "Inaugural Rosters",
+   "heading": "INAUGURAL ROSTERS FOR THE 2024 SEASON.",
+   "columns": [
+    "Team",
+    "Forwards",
+    "Defenders",
+    "Goaltenders",
+    "Reserves",
+    "LTIR"
+   ],
+   "rows": [
+    [
+     "PWHL Boston",
+     "Brandt, Hannah (Drafted 5-27)\nDarkangelo, Shiann (Drafted 12-70)\nGabel, Loren (Drafted 4-22)\nGirard, Taylor (Drafted 9-51)\nKnight, Hilary (Signed FA)\nKosta, Nicole (Camp Invite)\nMarvin, Gigi (Camp Invite)\nMüller, Alina (Drafted 1-3)\nPelkey, Amanda (Camp Invite)\nRattray, Jamie Lee (Drafted 3-15)\nSchafzahl, Theresa (Drafted 7-39)\nShirley, Sophie (Drafted 11-63)\nWenczkowski, Taylor (Camp Invite)",
+     "Brown, Emily (Drafted 8-46)\nDiGirolamo, Jessica (Drafted 6-34)\nFratkin, Kaleigh (Camp Invite)\nHealey, Jess (Drafted 15-87)\nJaques, Sophie (Drafted 2-10)\nKeller, Megan (Signed FA)\nMorin, Sidney (Drafted 9-49 MIN)",
+     "Frankel, Aerin\n(Signed FA)\nKronish, Cami\n(Camp Invite)\nSöderberg, Emma\n(Drafted 10-58)",
+     "Buckles, Emma\n(Drafted 13-75) D\nDavis, Sammy\n(Camp Invite) F\nIsbell, Samantha\n(Camp Invite) F",
+     ""
+    ],
+    [
+     "PWHL Minnesota",
+     "Bryant, Brooke (Camp Invite)\nButorac, Claire (Camp Invite)\nCava, Michela (Drafted 12-72)\nCoyne Schofield, Kendall (Signed FA)\nDeGeorge, Clair (Drafted 6-36)\nFleming, Brittyn (Camp Invite)\nHeise, Taylor (Drafted 1-1)\nKřížová, Denisa (Drafted 8-48)\nKunin, Sophia (Drafted 10-60)\nPannek, Kelly (Signed FA)\nSchepers, Liz (Drafted 13-73)\nTapani, Susanna (Drafted 5-25)\nZumwinkle, Grace (Drafted 3-13)",
+     "Buchbinder, Natalie (Drafted 7-37)\nChannell, Mellissa (Drafted 10-59 TOR)\nCook, Abby (Camp Invite)\nFlaherty, Maggie (Drafted 4-24)\nGreco, Emma (Camp Invite)\nKremer, Dominique (Camp Invite)\nStecklein, Lee (Signed FA)",
+     "Hensley, Nicole\n(Drafted 2-12)\nLeveille, Amanda\n(Drafted 11-61)\nRooney, Maddie\n(Camp Invite)",
+     "Bench, Lauren\n(Camp Invite) G\nBoreen, Abigail\n(Camp Invite) F\nNightengale, Nikki\n(Camp Invite) D",
+     "Brodt, Sydney\n(Drafted 15-85) F"
+    ],
+    [
+     "PWHL Montréal",
+     "Bettez, Ann-Sophie (Drafted 14-79)\nBujold, Sarah (Camp Invite)\nDalton, Claire (Drafted 12-67)\nDavid, Gabrielle (Drafted 9-54)\nDempsey, Jillian (Drafted 11-66)\nLefort, Sarah (Camp Invite)\nLum, Leah (Camp Invite)\nMarchment, Kennedy (Drafted 6-31)\nMurphy, Maureen (Drafted 3-18)\nO'Neill, Kristin (Drafted 2-7)\nPoulin, Marie-Philip (Signed FA)\nStacey, Laura (Signed FA)\nVanišová, Tereza (Drafted 7-42)",
+     "Ambrose, Erin (Drafted 1-6)\nBizal, Madison (Drafted 8-43)\nDaoust, Catherine (Camp Invite)\nKeopple, Mariah (Camp Invite)\nLaganière, Brigitte (Camp Invite)\nLásková, Dominika (Drafted 4-19)\nTabin, Kati (Drafted 5-30)",
+     "Boissonnault, Marlène\n(Camp Invite)\nChuli, Elaine\n(Drafted 13-78)\nDesbiens, Ann-Renée\n(Signed FA)",
+     "Daoust, Mélodie\n(Camp Invite) F\nDubois, Catherine\n(Camp Invite) F\nPoznikoff, Alexandra\n(Camp Invite) F",
+     ""
+    ],
+    [
+     "PWHL New York",
+     "Aurard, Chloé (Drafted 4-21)\nCarpenter, Alex (Signed FA)\nDownie-Landry, Jade (Drafted 9-52)\nEldridge, Jessie (Drafted 3-16)\nGiguère, Elizabeth (Drafted 5-28)\nLabelle, Alexandra (Drafted 15-88)\nLevis, Paetyn (Drafted 10-57)\nNorcross, Savannah (Camp Invite)\nPacker, Madison (Camp Invite)\nRoque, Abby (Signed FA)\nSaulnier, Jill (Drafted 7-40)\nVespa, Kayla (Drafted 13-76)\nWoods, Emma (Drafted 14-81)",
+     "Baker, Taylor (Camp Invite)\nBourbonnais, Jaime (Drafted 2-9)\nFällman, Johanna (Camp Invite)\nHobson, Brooke (Drafted 8-45)\nShelton, Ella (Drafted 1-4)\nZafuto, Olivia (Drafted 12-69)\nZandee-Hart, Micah (Signed FA)",
+     "Levy, Abbey\n(Drafted 11-64)\nPost, Lindsey\n(Camp Invite)\nSchroeder, Corinne\n(Drafted 6-33)",
+     "Gruschow, Alexa\n(Camp Invite) F\nOlivier, Carley\n(Camp Invite) D\nThompson, Claire\n(Camp Invite) D",
+     ""
+    ],
+    [
+     "PWHL Ottawa",
+     "Adzija, Lexie (Drafted 11-65)\nClark, Emily (Signed FA)\nDella Rovere, Kristin (Drafted 10-56)\nGarát-Gasparics, Fanni (Camp Invite)\nGilmore, Becca (Camp Invite)\nGrant-Mentis, Mikyla (Camp Invite)\nHughes, Gabrielle (Drafted 4-20)\nJenner, Brianne (Signed FA)\nMrázová, Kateřina (Drafted 8-44)\nScamurra, Hayley (Drafted 5-29)\nShiga, Akane (Camp Invite)\nSnodgrass, Natalie (Camp Invite)\nWatts, Daryl (Drafted 6-32)",
+     "Bell, Ashton (Drafted 2-8)\nBoulier, Amanda (Drafted 13-77)\nBoyd, Zoe (Drafted 9-53)\nHarmon, Savannah (Drafted 1-5)\nHowran, Victoria (Camp Invite)\nRoese, Jincy (Drafted 3-17)\nTejralová, Aneta (Drafted 7-41)",
+     "Abstreiter, Sandra\n(Drafted 12-68)\nMaschmeyer, Emerance\n(Signed FA)\nMcQuigge, Rachel\n(Camp Invite)",
+     "Davison, Taylor\n(Camp Invite) D\nDemers, Rosalie\n(Camp Invite) F\nSchneider, Malia\n(Camp Invite) F",
+     ""
+    ],
+    [
+     "PWHL Toronto",
+     "Cogan, Samantha (Camp Invite)\nCompher, Jesse (Drafted 5-26)\nConnors, Maggie (Drafted 11-62)\nHoward, Brittany (Drafted 8-47)\nJones, Jess (Camp Invite)\nLeslie, Rebecca (Drafted 12-71)\nMaltais, Emma (Drafted 2-11)\nMiller, Hannah (Drafted 13-74)\nNurse, Sarah (Signed FA)\nSpooner, Natalie (Drafted 4-23)\nTurnbull, Blayre (Signed FA)\nVasko, Alexa (Drafted 14-83)\nWilloughby, Kaitlin (Camp Invite)",
+     "Fast, Renata (Signed FA)\nFlanagan, Kali (Drafted 6-35)\nKnowles, Olivia (Drafted 15-86)\nLarocque, Jocelyne (Drafted 1-2)\nMunroe, Allie (Drafted 9-50)\nPoulin-Labelle, Maude (Drafted 10-55 MTL)\nRougeau, Lauriane (Camp Invite)",
+     "Campbell, Kristen\n(Drafted 3-14)\nHowe, Erica\n(Camp Invite)\nJackson, Carly\n(Camp Invite)",
+     "Bach, Victoria\n(Drafted 7-38) F\nKeenan, Emma\n(Camp Invite) D\nKondas, Jessica\n(Camp Invite) D",
+     ""
+    ]
+   ],
+   "links": [
+    [],
+    [],
+    [],
+    [],
+    [],
+    []
+   ]
+  },
+  {
+   "section": "Inaugural Free Agency Period Signings",
+   "heading": "ALL PLAYER SIGNINGS DURING THE 2023 INAUGURAL FREE AGENCY PERIOD",
+   "columns": [
+    "Team",
+    "Inaugural Free Agency Signings"
+   ],
+   "rows": [
+    [
+     "PWHL Boston",
+     "Megan Keller\nAerin Frankel\nHilary Knight"
+    ],
+    [
+     "PWHL Minnesota",
+     "Kelly Pannek\nKendall Coyne Schofield\nLee Stecklein"
+    ],
+    [
+     "PWHL Montréal",
+     "Ann Renée Desbiens\nLaura Stacey\nMarie-Philip Poulin"
+    ],
+    [
+     "PWHL New York",
+     "Alex Carpenter\nMicah Zandee-Hart\nAbby Roque"
+    ],
+    [
+     "PWHL Ottawa",
+     "Emily Clark\nEmerance Maschmeyer\nBrianne Jenner"
+    ],
+    [
+     "PWHL Toronto",
+     "Blayre Turnbull\nRenata Fast\nSarah Nurse"
+    ]
+   ],
+   "links": [
+    [],
+    [],
+    [],
+    [],
+    [],
+    []
+   ]
+  }
+ ]
+}

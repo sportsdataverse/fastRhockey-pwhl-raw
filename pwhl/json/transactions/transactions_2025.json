@@ -1,0 +1,41 @@
+{
+ "season": 2025,
+ "url": "https://www.thepwhl.com/en/transactions-2024-25",
+ "tables": [
+  {
+   "section": "Trades",
+   "heading": "ALL PLAYER TRADES COMPLETED DURING THE 2024 OFFSEASON AND 2024-25 SEASON.",
+   "columns": [
+    "Team 1",
+    "Receives",
+    "Team 2",
+    "Receives",
+    "Date"
+   ],
+   "rows": [
+    [
+     "Boston Fleet",
+     "Jill Saulnier",
+     "New York Sirens",
+     "Taylor Girard",
+     "January 21, 2025"
+    ],
+    [
+     "Ottawa Charge",
+     "Victoria Bush, Jocelyne Larocque",
+     "Toronto Sceptres",
+     "Savannah Harmon, Hayley Scamurra",
+     "December 30, 2024"
+    ]
+   ],
+   "links": [
+    [
+     "/en/news/2025/january/21/new-york-sirens-and-boston-fleet-complete-trade"
+    ],
+    [
+     "/en/news/2024/december/30/ottawa-charge-and-toronto-sceptres-complete-trade"
+    ]
+   ]
+  }
+ ]
+}
