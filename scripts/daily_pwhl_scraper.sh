@@ -69,6 +69,8 @@ do
         git config --local user.name "Github Action"
         BLOCK_RC=0
         Rscript R/scrape_pwhl_raw.R -s $i -e $i -r $RESCRAPE || BLOCK_RC=1
+        # The league site's transactions page and injured-reserve posts. A failure is red, and blocks no games.
+        PWHL_RAW_ARGS="-s $i -e $i" bash scripts/pwhl_raw.sh 04 || BLOCK_RC=1
         # Commit even after an R failure: games already captured are still good.
         sdv_commit_push "PWHL Raw Updated (Start: $i End: $i)" pwhl || BLOCK_RC=1
         exit "$BLOCK_RC"

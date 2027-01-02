@@ -41,7 +41,7 @@ def test_workflow_yaml_parses():
         yaml.safe_load(w.read_text(encoding="utf-8"))
 
 
-def _run_daily_scraper(tmp_path, rscript_rc, push_rc):
+def _run_daily_scraper(tmp_path, rscript_rc, push_rc, stage_rc=0):
     """Run the real daily script in a scratch dir with Rscript and git stubbed out."""
     import os
 
@@ -53,6 +53,8 @@ def _run_daily_scraper(tmp_path, rscript_rc, push_rc):
         stub = bin_dir / name
         stub.write_text(f"#!/bin/bash\n{body}\n", newline="\n")
         stub.chmod(0o755)
+    (tmp_path / "scripts").mkdir()
+    (tmp_path / "scripts" / "pwhl_raw.sh").write_text(f'echo "stage $* $PWHL_RAW_ARGS"; exit {stage_rc}\n', newline="\n")
     env = {**os.environ, "PATH": f"{bin_dir}:{os.environ['PATH']}", "SDV_ROTATE_LOGS": "/nonexistent"}
     cmd = ["bash", str(ROOT / "scripts" / "daily_pwhl_scraper.sh"), "-s", "2027", "-e", "2027", "-r", "FALSE"]
     return subprocess.run(cmd, cwd=tmp_path, env=env, capture_output=True, text=True)
@@ -60,10 +62,13 @@ def _run_daily_scraper(tmp_path, rscript_rc, push_rc):
 
 def test_daily_scraper_exit_code(tmp_path):
     """A crashed scraper or rejected push must be red; before 2026-12-21 both exited 0."""
-    for name, rscript_rc, push_rc, ok in (("good", 0, 0, True), ("r_fail", 1, 0, False), ("push_fail", 0, 1, False)):
+    cases = (("good", 0, 0, 0), ("r_fail", 1, 0, 0), ("push_fail", 0, 1, 0), ("stage_fail", 0, 0, 1))
+    for name, rscript_rc, push_rc, stage_rc in cases:
+        ok = name == "good"
         case = tmp_path / name
         case.mkdir()
-        proc = _run_daily_scraper(case, rscript_rc, push_rc)
+        proc = _run_daily_scraper(case, rscript_rc, push_rc, stage_rc)
+        assert "stage 04 -s 2027 -e 2027" in proc.stdout
         assert (proc.returncode == 0) is ok, f"{name}: rc={proc.returncode}\n{proc.stdout}{proc.stderr}"
-        if name == "r_fail":
+        if name in ("r_fail", "stage_fail"):
             assert "pushed: PWHL Raw Updated" in proc.stdout, "captured games must still be pushed"

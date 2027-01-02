@@ -25,7 +25,7 @@ flowchart TB;
     subgraph A[fastRhockey-pwhl-raw];
         direction TB;
         A1[scripts/daily_pwhl_scraper.sh]-->A2[R/scrape_pwhl_raw.R];
-        A3[scripts/pwhl_raw.sh]-->A4[python/pwhl_raw_01_schedules.py ... 03_link_master.py];
+        A3[scripts/pwhl_raw.sh]-->A4[python/pwhl_raw_01_schedules.py ... 04_transactions.py];
     end;
 
     subgraph B[fastRhockey-pwhl-data];
@@ -65,12 +65,15 @@ The files are committed here. This repository publishes no releases. A season is
 | `pwhl/schedules/` | One schedule per season |
 | `pwhl/json/raw/` | Each game as HockeyTech returned it, one file per game id |
 | `pwhl/json/final/` | Each game after cleaning. The build reads these |
+| `pwhl/json/transactions/transactions_<season>.json` | The league's transactions page: signings, trades and expansion moves, as printed |
+| `pwhl/json/transactions/news_<season>.json` | Every dated news post, with only its sentences on injured reserve, the reserve list and day-to-day players |
 
 ### **Data sources**
 
 - **HockeyTech statviewfeed** — play-by-play, game summary, schedule
 - **HockeyTech gc feed** — game center summary (scoring, penalties, shots, three stars)
 - **HockeyTech modulekit** — game shifts (`view=gameshifts`)
+- **thepwhl.com** — transactions pages and news posts. The 2024-25 page lost its signings table, so only that season's two trades are here
 
 ## **Usage**
 
@@ -92,7 +95,7 @@ Other game ids are in `pwhl/pwhl_schedule_master.parquet`.
 
 | Command | What it does |
 |---|---|
-| `bash scripts/daily_pwhl_scraper.sh -s 2027 -e 2027` | Scrapes the season's schedule and games, commits and **pushes** |
+| `bash scripts/daily_pwhl_scraper.sh -s 2027 -e 2027` | Scrapes the season's schedule, games, transactions page and new news posts, commits and **pushes** |
 | `bash scripts/daily_pwhl_scraper.sh -s 2027 -e 2027 -r FALSE` | The same, skipping games already saved |
 | `PWHL_RAW_ARGS="-s 2027 -e 2027" bash scripts/pwhl_raw.sh 01` | Runs the numbered stages you name and commits nothing |
 
@@ -115,13 +118,15 @@ fastRhockey-pwhl-raw/
 │   ├── pwhl_raw/
 │   ├── pwhl_raw_01_schedules.py
 │   ├── pwhl_raw_02_games.py
-│   └── pwhl_raw_03_link_master.py
+│   ├── pwhl_raw_03_link_master.py
+│   └── pwhl_raw_04_transactions.py
 ├── scripts/   # bash drivers (the daily/weekly entry points)
 │   ├── daily_pwhl_scraper.sh
 │   └── pwhl_raw.sh
 └── tests/   # test suite
     ├── test_flat_parsers.py
-    └── test_scripts_and_workflows.py
+    ├── test_scripts_and_workflows.py
+    └── test_transactions.py
 ```
 
 <!-- END GENERATED: layout -->
@@ -170,6 +175,7 @@ Every numbered pipeline stage in `python/` (auto-listed; run subsets with the `s
 - `python/pwhl_raw_01_schedules.py`
 - `python/pwhl_raw_02_games.py`
 - `python/pwhl_raw_03_link_master.py`
+- `python/pwhl_raw_04_transactions.py`
 
 ## **Maintainer setup**
 

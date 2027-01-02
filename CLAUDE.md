@@ -63,6 +63,11 @@ existing JSON files. Output paths the scraper writes:
 - `pwhl/schedules/parquet/pwhl_schedule_{end_year}.parquet` — same content, parquet format
 - `pwhl/pwhl_schedule_master.rds` / `pwhl_schedule_master.parquet` — combined schedule across all seasons
 
+After the R scrape the daily script runs stage 04 (`python/pwhl_raw_04_transactions.py`, scheduled Python, not R), which
+reads thepwhl.com, not HockeyTech: `pwhl/json/transactions/transactions_{end_year}.json` (the transactions page's
+tables) and `news_{end_year}.json` (roster-status sentences from news posts; a post already in the file is not read
+again, so delete its entry to re-read it). Its failure makes the run red but never blocks the games.
+
 ## Project Structure
 
 ```
